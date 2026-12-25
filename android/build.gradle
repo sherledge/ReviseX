@@ -10,6 +10,9 @@ allprojects {
                     if (namespace == null) {
                         namespace project.group
                     }
+                    // Build the app and every plugin with the same installed Android SDK versions.
+                    compileSdkVersion 34
+                    buildToolsVersion "36.0.0"
                 }
             }
         }

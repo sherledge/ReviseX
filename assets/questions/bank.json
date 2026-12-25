@@ -1,0 +1,5231 @@
+{
+"version": 1,
+"questions": [
+{
+"id": 1,
+"s": "Operating Systems",
+"q": "In a timesharing operating system, when the time slot assigned to a process is completed, the process moves from the current state to?",
+"o": [
+"Suspended state",
+"Terminated state",
+"Ready state",
+"Blocked state"
+],
+"a": 2,
+"w": "Its time ran out but it can still run, so it goes back to the ready queue to wait for its next turn."
+},
+{
+"id": 2,
+"s": "Operating Systems",
+"q": "Dirty bit is used to indicate which of the following?",
+"o": [
+"A page fault has occurred",
+"A page has corrupted data",
+"A page has been modified after being loaded into memory",
+"An illegal access of page"
+],
+"a": 2,
+"w": "A set dirty bit means the copy in memory differs from disk, so the page must be written back before it is replaced."
+},
+{
+"id": 3,
+"s": "Operating Systems",
+"q": "What is a short-term scheduler?",
+"o": [
+"It selects which process has to be brought into the ready queue",
+"It selects which process has to be executed next and allocates CPU",
+"It selects which process to remove from memory by swapping",
+"None of the mentioned"
+],
+"a": 1,
+"w": "The short-term (CPU) scheduler picks from the ready queue. The long-term scheduler decides which jobs enter that queue."
+},
+{
+"id": 4,
+"s": "Operating Systems",
+"q": "When a process fails, most operating systems write the error information to a",
+"o": [
+"New file",
+"Another running process",
+"log file",
+"None of the mentioned"
+],
+"a": 2,
+"w": "Error details go to a log file so they can be examined later. A core dump may also save the process memory."
+},
+{
+"id": 5,
+"s": "Operating Systems",
+"q": "If a process is executing in its critical section, then no other processes can be executing in their critical section. What is this condition called?",
+"o": [
+"Mutual exclusion",
+"Critical exclusion",
+"Synchronous exclusion",
+"Asynchronous exclusion"
+],
+"a": 0,
+"w": "Mutual exclusion means only one process may be inside the critical section at a time."
+},
+{
+"id": 6,
+"s": "Operating Systems",
+"q": "When are the register context and stack of a thread deallocated?",
+"o": [
+"When the thread terminates",
+"When the thread blocks",
+"When the thread unblocks",
+"When the thread spawns"
+],
+"a": 0,
+"w": "Each thread owns its registers and stack, so they are freed only when that thread ends."
+},
+{
+"id": 7,
+"s": "Operating Systems",
+"q": "Out of these page replacement algorithms, which one suffers from Belady's anomaly?",
+"o": [
+"LRU",
+"FIFO",
+"Both LRU and FIFO",
+"Optimal Page Replacement"
+],
+"a": 1,
+"w": "With FIFO, adding frames can increase page faults. LRU and Optimal are stack algorithms, so they never show this."
+},
+{
+"id": 8,
+"s": "Operating Systems",
+"q": "Which one of these is NOT shared by the same process's threads?",
+"o": [
+"Address Space",
+"Stack",
+"Message Queue",
+"File Descriptor Table"
+],
+"a": 1,
+"w": "Threads share the address space, files and message queues, but each needs its own stack for its own function calls."
+},
+{
+"id": 10,
+"s": "Operating Systems",
+"q": "In a computer system that consists of n number of CPUs, the maximum processes that can exist in the Ready State would be:",
+"o": [
+"Independent of n",
+"2n",
+"n^2",
+"n"
+],
+"a": 0,
+"w": "Only the number of running processes is limited by the number of CPUs. The ready queue can be any length."
+},
+{
+"id": 11,
+"s": "Database Systems",
+"q": "Which of the following is preserved in execution of transaction in isolation?",
+"o": [
+"Atomicity",
+"Isolation",
+"Durability",
+"Consistency"
+],
+"a": 3,
+"w": "Running a transaction by itself takes the database from one consistent state to another."
+},
+{
+"id": 12,
+"s": "Database Systems",
+"q": "Identify the statement among the following that is FALSE.",
+"o": [
+"The relation in which all keys have only a single attribute is in its 2NF",
+"A relation that has two attributes is in its BCNF",
+"The prime attribute can depend transitively on any key in the case of a relation that is in its BCNF",
+"The prime attribute can depend transitively on any key in the case of a relation that is in its 3NF"
+],
+"a": 2,
+"w": "In BCNF every determinant is a superkey, so no attribute, prime or not, can depend transitively on a key."
+},
+{
+"id": 13,
+"s": "Database Systems",
+"q": "The term for information that describes what type of data is available in a database is:",
+"o": [
+"Data dictionary",
+"Data repository",
+"Index data",
+"Metadata"
+],
+"a": 3,
+"w": "Metadata is data about data: names, types and constraints. A data dictionary is the place where it is stored."
+},
+{
+"id": 14,
+"s": "Data Structures",
+"q": "B Trees are considered BALANCED because",
+"o": [
+"The lengths of the paths from the root to all leaf nodes are all equal.",
+"The lengths of the paths from the root to all leaf nodes differ from each other by at most 1.",
+"The number of children of any two non-leaf sibling nodes differ by at most 1.",
+"The number of records in any two leaf nodes differ by at most 1."
+],
+"a": 0,
+"w": "Every leaf of a B tree is at the same depth, so all root-to-leaf paths have equal length."
+},
+{
+"id": 15,
+"s": "Database Systems",
+"q": "An entity in A is associated with at most one entity in B. An entity in B, however, can be associated with any number (zero or more) of entities in A.",
+"o": [
+"One-to-many",
+"One-to-one",
+"Many-to-many",
+"Many-to-one"
+],
+"a": 3,
+"w": "Many A entities can share one B entity, so the relationship from A to B is many-to-one."
+},
+{
+"id": 16,
+"s": "Data Structures",
+"q": "Convert the following infix expression into its equivalent postfix expression.\n(A + B ^ D) / (E - F) + G",
+"o": [
+"(A B D ^ + E F - / G +)",
+"(A B D + ^ E F - / G +)",
+"(A B D ^ + E F / - G +)",
+"(A B D E F + ^ / - G +)"
+],
+"a": 0,
+"w": "Do ^ first (B D ^), then + with A, then E F -, then the division, and add G last."
+},
+{
+"id": 17,
+"s": "Data Structures",
+"q": "The result of preorder traversal is same as:",
+"o": [
+"Depth-first order",
+"Breadth-first search",
+"Topological order",
+"Linear order"
+],
+"a": 0,
+"w": "Preorder visits a node before going down into its children, which is exactly depth-first order."
+},
+{
+"id": 18,
+"s": "Data Structures",
+"q": "Queues serve major role in",
+"o": [
+"Simulation of recursion",
+"Simulation of arbitrary linked list",
+"Simulation of limited resource allocation",
+"Simulation of heap sort"
+],
+"a": 2,
+"w": "A queue serves waiting requests in arrival order, which models sharing a limited resource such as a printer."
+},
+{
+"id": 19,
+"s": "Data Structures",
+"q": "In the worst case, the number of comparisons needed to search a singly linked list of length n for a given element is?",
+"o": [
+"log 2n",
+"n^2",
+"log 2n - 1",
+"n"
+],
+"a": 3,
+"w": "If the element is last or missing, every one of the n nodes must be checked."
+},
+{
+"id": 20,
+"s": "Data Structures",
+"q": "If several elements are competing for the same bucket in the hash table, what is it called?",
+"o": [
+"Collision",
+"Clustering",
+"Load Factor",
+"Rehashing"
+],
+"a": 0,
+"w": "A collision is two or more keys hashing to the same bucket. Clustering is occupied slots bunching together."
+},
+{
+"id": 21,
+"s": "Data Structures",
+"q": "What is the number of edges present in a complete graph having n vertices?",
+"o": [
+"(n*(n+1))/2",
+"(n*(n-1))/2",
+"n",
+"Information given is insufficient"
+],
+"a": 1,
+"w": "Each of the n vertices joins n-1 others, and halving avoids counting every edge twice."
+},
+{
+"id": 22,
+"s": "Data Structures",
+"q": "Which of the following is not an in-place sorting algorithm?",
+"o": [
+"Selection sort",
+"Heap sort",
+"Quick sort",
+"Merge sort"
+],
+"a": 3,
+"w": "Standard merge sort needs an extra array of size n to merge. The others work inside the original array."
+},
+{
+"id": 23,
+"s": "Data Structures",
+"q": "The time complexity of heap sort in worst case is:",
+"o": [
+"O(log n)",
+"O(n)",
+"O(n log n)",
+"O(n^2)"
+],
+"a": 2,
+"w": "Each of the n removals costs O(log n) to restore the heap, whatever the input order."
+},
+{
+"id": 24,
+"s": "Data Structures",
+"q": "Consider a situation where swap operation is very costly. Which of the following sorting algorithms should be preferred so that the number of swap operations are minimized in general?",
+"o": [
+"Heap Sort",
+"Selection Sort",
+"Insertion Sort",
+"Merge Sort"
+],
+"a": 1,
+"w": "Selection sort makes at most n-1 swaps, one per position."
+},
+{
+"id": 25,
+"s": "Computer Organization",
+"q": "Search concept used in associative memory is:",
+"o": [
+"Parallel search",
+"Sequential search",
+"Binary Search",
+"Selection search"
+],
+"a": 0,
+"w": "Associative memory compares the search key with every stored word at the same time."
+},
+{
+"id": 26,
+"s": "Computer Organization",
+"q": "Memory interleaving is done to:",
+"o": [
+"Increase the amount of logical memory",
+"Reduce memory access time",
+"Simplify memory interfacing",
+"Reduce page faults"
+],
+"a": 1,
+"w": "Consecutive addresses sit in different banks, so several banks can work at once and the average wait falls."
+},
+{
+"id": 27,
+"s": "Computer Organization",
+"q": "Which of the following DMA transfer modes and interrupt handling mechanisms will enable the highest I/O bandwidth?",
+"o": [
+"Transparent DMA and Polling interrupts",
+"Cycle-Stealing and Vectored interrupts",
+"Block Transfer and vectored interrupts",
+"Block transfer and Polling interrupts"
+],
+"a": 2,
+"w": "Block transfer moves data in bulk without giving the bus back each time, and vectored interrupts avoid wasteful polling."
+},
+{
+"id": 28,
+"s": "Computer Organization",
+"q": "Consider this sequence of micro-operations. What does it do?\nMBR <- PC\nMAR <- X\nPC <- Y\nMemory[MAR] <- MBR",
+"o": [
+"Data transfer from PC to memory location X, then PC is updated to Y",
+"Data transfer from PC to memory location Y, then PC is updated to X",
+"Data transfer from memory location X to PC, then PC is updated to Y",
+"Data transfer from memory location Y to PC, then PC is updated to X"
+],
+"a": 0,
+"w": "PC is copied through MBR into memory address X, then PC takes the new value Y. This is how an interrupt saves the return address."
+},
+{
+"id": 29,
+"s": "Computer Organization",
+"q": "Register renaming is done in pipelined processors",
+"o": [
+"as an alternative to register allocation at compile time",
+"For efficient access to function parameters and local variables",
+"to handle certain kinds of hazards",
+"as part of address translation"
+],
+"a": 2,
+"w": "Giving each write its own physical register removes false dependencies (WAR and WAW hazards)."
+},
+{
+"id": 31,
+"s": "Computer Organization",
+"q": "A cache has a 64 KB capacity, 128-byte lines (blocks), and is 4-way set associative. How many sets does the cache have?",
+"o": [
+"64",
+"128",
+"256",
+"32"
+],
+"a": 1,
+"w": "64 KB / 128 B = 512 lines. With 4 lines per set, that is 512 / 4 = 128 sets."
+},
+{
+"id": 32,
+"s": "Computer Organization",
+"q": "A machine with N different opcodes can contain how many different sequences of micro-operations.",
+"o": [
+"2^N",
+"N^N",
+"N^2",
+"N"
+],
+"a": 3,
+"w": "Each opcode triggers its own fixed micro-operation sequence, so N opcodes give N sequences."
+},
+{
+"id": 33,
+"s": "Computer Organization",
+"q": "How many 32K x 1 RAM chips are needed to provide a memory capacity of 256K-bytes?",
+"o": [
+"8",
+"32",
+"64",
+"128"
+],
+"a": 2,
+"w": "256K bytes = 2048K bits, and 2048K / 32K = 64 chips."
+},
+{
+"id": 34,
+"s": "Automata Theory",
+"q": "Can a DFA recognize the language of all palindromes over {a, b}?",
+"o": [
+"Yes",
+"No",
+"Yes, if it has enough states",
+"Can't be determined"
+],
+"a": 1,
+"w": "Checking a palindrome means remembering an unlimited first half, which a finite number of states cannot do."
+},
+{
+"id": 35,
+"s": "Automata Theory",
+"q": "Which of the following statement is correct?",
+"o": [
+"All Regular grammar are context free but not vice versa",
+"All context free grammar are regular grammar but not vice versa",
+"Regular grammar and context free grammar are the same entity",
+"None of the mentioned"
+],
+"a": 0,
+"w": "Regular grammars are a restricted form of context-free grammars, so the reverse does not hold."
+},
+{
+"id": 36,
+"s": "Automata Theory",
+"q": "Suppose A -> xBz and B -> y, then the simplified grammar would be:",
+"o": [
+"A -> xyz",
+"A -> xBz | xyz",
+"A -> xBz | B | y",
+"None of the mentioned"
+],
+"a": 0,
+"w": "Replace B with y directly and the unit of indirection disappears, leaving A -> xyz."
+},
+{
+"id": 38,
+"s": "Automata Theory",
+"q": "The language of balanced parenthesis is:",
+"o": [
+"Regular",
+"Non regular",
+"May be regular",
+"None of the mentioned"
+],
+"a": 1,
+"w": "Matching brackets needs counting to any depth. Finite automata cannot count, so it is context-free but not regular."
+},
+{
+"id": 39,
+"s": "Automata Theory",
+"q": "Which of these problems is undecidable?",
+"o": [
+"Halting problem",
+"Boolean Satisfiability problem",
+"Both the halting problem and Boolean satisfiability",
+"None of the mentioned"
+],
+"a": 0,
+"w": "No algorithm decides halting for all programs. Boolean satisfiability is hard (NP-complete) but can be solved by trying every assignment."
+},
+{
+"id": 40,
+"s": "Automata Theory",
+"q": "A language L is said to be ______ if there is a turing machine M such that L(M) = L and M halts at every point.",
+"o": [
+"Turing acceptable",
+"Decidable",
+"Undecidable",
+"None of the mentioned"
+],
+"a": 1,
+"w": "If a machine halts on every input with the right yes or no, the language is decidable (recursive)."
+},
+{
+"id": 41,
+"s": "Data Structures",
+"q": "The Inorder and Preorder traversal of a binary tree is d beafcg and a b d e c f g respectively. Which among the following is the correct Post Order Traversal Sequence for this tree?",
+"o": [
+"Debfgca",
+"Edbgfca",
+"Edbfgca",
+"Defgbca"
+],
+"a": 0,
+"w": "Preorder gives root a. Inorder splits it into left \"d b e\" and right \"f c g\". Postorder is left, right, root: d e b f g c a."
+},
+{
+"id": 42,
+"s": "Data Structures",
+"q": "Which of the following is not the application of stack?",
+"o": [
+"A parenthesis balancing program",
+"Tracking of local variables at run time",
+"Compiler Syntax Analyzer",
+"Data Transfer between two asynchronous processes"
+],
+"a": 3,
+"w": "Asynchronous data transfer needs first-in-first-out order, so it uses a queue."
+},
+{
+"id": 45,
+"s": "Data Structures",
+"q": "The optimal data structure used to solve Tower of Hanoi is",
+"o": [
+"Tree",
+"Heap",
+"Priority queue",
+"Stack"
+],
+"a": 3,
+"w": "The standard recursive solution keeps its pending moves on the call stack."
+},
+{
+"id": 50,
+"s": "Operating Systems",
+"q": "For which of the following purposes, Banker's algorithm is used?",
+"o": [
+"Avoiding deadlock",
+"Solving deadlock",
+"Recover from deadlock",
+"None"
+],
+"a": 0,
+"w": "It grants a request only if the system stays in a safe state, so deadlock is avoided in advance."
+},
+{
+"id": 51,
+"s": "Operating Systems",
+"q": "Identify the system calls that on termination does not return control to the calling point.",
+"o": [
+"exec",
+"fork",
+"longjmp",
+"ioctl"
+],
+"a": 0,
+"w": "A successful exec replaces the whole program, so there is no old code left to return to."
+},
+{
+"id": 54,
+"s": "Operating Systems",
+"q": "What is a long-term scheduler?",
+"o": [
+"It selects processes which have to be brought into the ready queue",
+"It selects processes which have to be executed next and allocates CPU",
+"It selects processes which have to remove from memory by swapping",
+"None of the mentioned"
+],
+"a": 0,
+"w": "The long-term scheduler controls how many jobs are admitted, which sets the degree of multiprogramming."
+},
+{
+"id": 55,
+"s": "Operating Systems",
+"q": "A systematic procedure for moving the CPU to new process is known as-",
+"o": [
+"Synchronization",
+"Deadlock",
+"Starvation",
+"Context Switching"
+],
+"a": 3,
+"w": "The old process state is saved and the new one loaded. That switch is pure overhead."
+},
+{
+"id": 56,
+"s": "Computer Organization",
+"q": "The amount of ROM needed to implement a 4-bit multiplier is",
+"o": [
+"64 bits",
+"128 bits",
+"1 Kbits",
+"2 Kbits"
+],
+"a": 3,
+"w": "Two 4-bit inputs give 2^8 = 256 rows, each with an 8-bit product: 256 x 8 = 2048 bits."
+},
+{
+"id": 59,
+"s": "Computer Organization",
+"q": "In an instruction execution pipeline, the earliest that the data TLB (Translation Lookaside Buffer) can be accessed is",
+"o": [
+"Before effective address calculation has started",
+"During effective address calculation",
+"After effective address calculation has completed",
+"After data cache lookup has completed"
+],
+"a": 2,
+"w": "The TLB translates the virtual address, so that address must be fully calculated first."
+},
+{
+"id": 60,
+"s": "Computer Organization",
+"q": "The technique whereby the DMA controller steals the access cycles of the processor to operate is called ------",
+"o": [
+"Fast Conning",
+"Memory Con",
+"Cycle Stealing",
+"Memory Stealing"
+],
+"a": 2,
+"w": "The DMA controller takes a memory cycle here and there while the CPU briefly waits."
+},
+{
+"id": 61,
+"s": "Computer Organization",
+"q": "For the daisy chain scheme of connecting I/O devices, which of the following statement is true?",
+"o": [
+"It gives non-uniform priority to various devices",
+"It is only useful for connecting slow devices to a processor",
+"It requires a separate interrupt pin on the processor for each device",
+"It gives uniform priority to all devices"
+],
+"a": 0,
+"w": "The device nearest the CPU sees the acknowledge signal first, so it always has higher priority."
+},
+{
+"id": 64,
+"s": "Database Systems",
+"q": "Which of the following is the property of transaction that protects data from system failure?",
+"o": [
+"Atomicity",
+"Isolation",
+"Durability",
+"Consistency"
+],
+"a": 2,
+"w": "Once committed, changes survive crashes, usually because they were first written to a log."
+},
+{
+"id": 67,
+"s": "Database Systems",
+"q": "Which of the following is known as minimal super key?",
+"o": [
+"Primary key",
+"Candidate key",
+"Foreign key",
+"None"
+],
+"a": 1,
+"w": "A candidate key is a superkey with no attribute to spare. The primary key is the candidate key you choose."
+},
+{
+"id": 69,
+"s": "Database Systems",
+"q": "Which commands are used to control access over objects in relational database?",
+"o": [
+"CASCADE & MVD",
+"GRANT & REVOKE",
+"QUE & QUIST",
+"None of these"
+],
+"a": 1,
+"w": "GRANT gives privileges and REVOKE takes them away. Together they are SQL's data control language."
+},
+{
+"id": 71,
+"s": "Automata Theory",
+"q": "A Language for which no DFA exists is a________",
+"o": [
+"Regular Language",
+"Non-Regular Language",
+"Context-Free Language",
+"Recursive Language"
+],
+"a": 1,
+"w": "DFAs accept exactly the regular languages, so no DFA means the language is not regular."
+},
+{
+"id": 72,
+"s": "Database Systems",
+"q": "Which of the following is TRUE?",
+"o": [
+"Every relation in 3NF is also in BCNF",
+"Every relation in 1NF is also in 2NF",
+"Every relation in BCNF is also in 3NF",
+"Every relation in 2NF is also in BCNF"
+],
+"a": 2,
+"w": "BCNF is stricter than 3NF, so everything in BCNF is in 3NF. The reverse can fail."
+},
+{
+"id": 75,
+"s": "Automata Theory",
+"q": "Given Grammar: S->A, A->aA, A->c, B->bA\nWhich among the following productions are Useless productions?",
+"o": [
+"S->A",
+"A->aA",
+"A->c",
+"B->bA"
+],
+"a": 3,
+"w": "B can never be reached from the start symbol S, so its production is never used."
+},
+{
+"id": 76,
+"s": "Automata Theory",
+"q": "The production of the form A->B, where A and B are non-terminals is called",
+"o": [
+"Null production",
+"Unit production",
+"Greibach Normal Form",
+"Chomsky Normal Form"
+],
+"a": 1,
+"w": "One non-terminal going to a single non-terminal is a unit production. Simplifying a grammar removes them."
+},
+{
+"id": 78,
+"s": "Data Structures",
+"q": "The prefix form of A-B/(C*D^E) is?",
+"o": [
+"-/*^ACBDE",
+"-ABCD*^DE",
+"-A/B*C^DE",
+"-A/BC*^DE"
+],
+"a": 2,
+"w": "Exponent first: ^DE, then *C^DE, then /B*C^DE, and finally -A/B*C^DE."
+},
+{
+"id": 79,
+"s": "Data Structures",
+"q": "Suppose we are sorting an array of eight integers using quicksort, and we have just finished the first partitioning with the array looking like this: 2 5 1 7 9 12 11 10\nWhich statement is correct?",
+"o": [
+"The pivot could be either the 7 or the 9.",
+"The pivot could be the 7, but it is not the 9",
+"The pivot is not the 7, but it could be the 9",
+"Neither the 7 nor the 9 is the pivot."
+],
+"a": 0,
+"w": "Both 7 and 9 have only smaller values to the left and larger values to the right."
+},
+{
+"id": 80,
+"s": "Data Structures",
+"q": "In a complete k-ary tree, every internal node has exactly k children or no child. The number of leaves in such a tree with n internal nodes is:",
+"o": [
+"nk",
+"(n - 1) k + 1",
+"n(k - 1) + 1",
+"n(k - 1)"
+],
+"a": 2,
+"w": "n internal nodes make nk children, plus the root gives nk+1 nodes. Take away n internal ones: n(k-1)+1."
+},
+{
+"id": 81,
+"s": "Data Structures",
+"q": "If a node in a Binary search tree has two children, then its inorder predecessor has",
+"o": [
+"No child",
+"No left child",
+"No right child",
+"Two children"
+],
+"a": 2,
+"w": "The predecessor is the rightmost node of the left subtree. If it had a right child, that child would be the predecessor."
+},
+{
+"id": 82,
+"s": "Data Structures",
+"q": "Using Bubble sort, the number of interchanges required to sort 5, 1, 6, 2 and 4 in ascending order is",
+"o": [
+"7",
+"5",
+"8",
+"6"
+],
+"a": 1,
+"w": "Bubble sort swaps once per inversion: (5,1), (5,2), (5,4), (6,2), (6,4) make 5."
+},
+{
+"id": 83,
+"s": "Data Structures",
+"q": "Which one of the following is a sequence container?",
+"o": [
+"stack",
+"deque",
+"queue",
+"set"
+],
+"a": 1,
+"w": "A deque stores items in sequence. In the C++ library, stack and queue are adapters, and set is associative."
+},
+{
+"id": 85,
+"s": "Data Structures",
+"q": "The data structure used in breadth first search algorithm is",
+"o": [
+"queue",
+"stack",
+"Heap",
+"Hash table"
+],
+"a": 0,
+"w": "A queue explores nodes in the order they were found, which gives level-by-level order."
+},
+{
+"id": 86,
+"s": "Operating Systems",
+"q": "The problem of indefinite blockage of low priority jobs in general priority scheduling algorithm can be solved using",
+"o": [
+"Swapping",
+"Dirty Bit",
+"Aging",
+"Compaction"
+],
+"a": 2,
+"w": "Aging slowly raises the priority of jobs that have waited long, so they eventually run."
+},
+{
+"id": 87,
+"s": "Operating Systems",
+"q": "Which of the following are the advantage of Multiprogramming?",
+"o": [
+"High and efficient CPU utilization",
+"CPU scheduling is not required",
+"Memory management is good",
+"All of the above"
+],
+"a": 0,
+"w": "When one job waits for I/O the CPU runs another, so it is rarely idle."
+},
+{
+"id": 88,
+"s": "Operating Systems",
+"q": "In the ______ algorithm, the disk head moves from one end to the other, servicing requests along the way. When the head reaches the other end, it immediately returns to the beginning of the disk without servicing any requests on the return trip.",
+"o": [
+"LOOK",
+"SCAN",
+"C-SCAN",
+"C-LOOK"
+],
+"a": 2,
+"w": "C-SCAN serves requests in one direction only and then jumps back, which gives more even waiting times."
+},
+{
+"id": 89,
+"s": "Operating Systems",
+"q": "Paging suffers from ______ fragmentation",
+"o": [
+"External",
+"Internal",
+"Physical",
+"All of the above"
+],
+"a": 1,
+"w": "The last page of a process is rarely full, and the unused part inside its frame is wasted."
+},
+{
+"id": 90,
+"s": "Computer Organization",
+"q": "The main virtue for using single Bus structure is",
+"o": [
+"Fast data transfers",
+"Cost effective connectivity and speed",
+"Cost effective connectivity and ease of attaching peripheral devices",
+"None of the mentioned"
+],
+"a": 2,
+"w": "One shared bus is cheap and new devices attach easily, but only one transfer can happen at a time."
+},
+{
+"id": 91,
+"s": "Computer Organization",
+"q": "Memory Buffer Register (MBR) is connected to",
+"o": [
+"Control Bus",
+"Address Bus",
+"Data Bus",
+"System Bus"
+],
+"a": 2,
+"w": "The MBR holds data moving to or from memory, so it sits on the data bus. The MAR sits on the address bus."
+},
+{
+"id": 92,
+"s": "Computer Organization",
+"q": "The basic component of arithmetic circuit is",
+"o": [
+"Parallel subtractor.",
+"Parallel adder.",
+"Half adder.",
+"Full adder."
+],
+"a": 1,
+"w": "Subtraction and most arithmetic are built from a parallel adder by changing its inputs."
+},
+{
+"id": 94,
+"s": "Computer Organization",
+"q": "The instruction -> Add LOCA, R0 does",
+"o": [
+"Adds the value of LOCA to R0 and stores in the temp register",
+"Adds the value of R0 to the address of LOCA",
+"Adds the values of both LOCA and R0 and stores it in R0",
+"Adds the value of LOCA with a value in accumulator and stores it in R0"
+],
+"a": 2,
+"w": "In this form the second operand, R0, is both a source and the destination."
+},
+{
+"id": 95,
+"s": "Computer Organization",
+"q": "Suppose, after analyzing a new cache design, you discover that the cache has far too many conflict misses, and this needs to be resolved. You know that you must increase associativity in order to decrease the number of cache misses. What are the implications of increasing associativity?",
+"o": [
+"Slower cache access time",
+"Increase index bits",
+"Increase block size",
+"All of these"
+],
+"a": 0,
+"w": "More ways per set means more tags to compare on every access, which slows down a hit."
+},
+{
+"id": 96,
+"s": "Computer Organization",
+"q": "Highly encoded schemes that use compact codes to specify a small number of functions in each micro instruction is",
+"o": [
+"Horizontal organisation",
+"Vertical organisation",
+"Diagonal organisation",
+"None of the mentioned"
+],
+"a": 1,
+"w": "Vertical microinstructions are short and encoded. Horizontal ones are long, with nearly one bit per control signal."
+},
+{
+"id": 98,
+"s": "Database Systems",
+"q": "Consider the join of a relation R with relation S. If R has m tuples and S has n tuples, then the maximum size of join is",
+"o": [
+"mn",
+"m-n",
+"(m+n)/2",
+"2(m+n)"
+],
+"a": 0,
+"w": "If every tuple of R matches every tuple of S, the join becomes the full cross product: m x n."
+},
+{
+"id": 99,
+"s": "Database Systems",
+"q": "An index record appears for every search key value in the file",
+"o": [
+"Dense index",
+"Sparse index",
+"Hash index",
+"Single-key index"
+],
+"a": 0,
+"w": "A dense index has an entry for every key value. A sparse one has entries for only some of them."
+},
+{
+"id": 101,
+"s": "Database Systems",
+"q": "Which of the following is a DDL command?",
+"o": [
+"Select",
+"Create",
+"Insert",
+"Delete"
+],
+"a": 1,
+"w": "CREATE changes the structure of the database (DDL). The others work on data inside it."
+},
+{
+"id": 102,
+"s": "Database Systems",
+"q": "The number of attributes in a relation is called its",
+"o": [
+"Cardinality",
+"Size",
+"Schema",
+"Degree"
+],
+"a": 3,
+"w": "Degree is the number of attributes (columns). Cardinality is the number of tuples (rows)."
+},
+{
+"id": 103,
+"s": "Database Systems",
+"q": "Consider the relation R(A,B,C,D,E) and the set F={AB->CE, E->AB, C->D}. What is the highest normal form of this relation?",
+"o": [
+"1 NF",
+"2 NF",
+"3 NF",
+"BCNF"
+],
+"a": 1,
+"w": "Keys are AB and E, so there is no partial dependency, but C -> D is transitive. That stops it at 2NF."
+},
+{
+"id": 104,
+"s": "Database Systems",
+"q": "What is the Lost Update Problem also known as?",
+"o": [
+"W-W Conflict",
+"W-R Conflict",
+"R-R Conflict",
+"None"
+],
+"a": 0,
+"w": "Two transactions write the same item and the first write is overwritten: a write-write conflict."
+},
+{
+"id": 106,
+"s": "Automata Theory",
+"q": "Which of the following is not a part of 5-tuple finite automata?",
+"o": [
+"Input alphabet",
+"Transition function",
+"Initial State",
+"Output Alphabet"
+],
+"a": 3,
+"w": "A finite automaton is states, input alphabet, transitions, start state and final states. Output belongs to Moore and Mealy machines."
+},
+{
+"id": 107,
+"s": "Automata Theory",
+"q": "Which of the following conversion is not possible (algorithmically)?",
+"o": [
+"Regular grammar to CFG",
+"Non Deterministic FA to Deterministic FA",
+"Non Deterministic PDA to Deterministic PDA",
+"Non Deterministic TM to Deterministic TM"
+],
+"a": 2,
+"w": "Nondeterministic PDAs are strictly more powerful than deterministic ones, so conversion is not always possible."
+},
+{
+"id": 108,
+"s": "Automata Theory",
+"q": "Regular expression for all strings starts with ab and ends with bba is:",
+"o": [
+"Aba^*b^*bba",
+"ab(ab)^*bba",
+"ab(a+b)^*bba",
+"All of the mentioned"
+],
+"a": 2,
+"w": "(a+b)* in the middle allows any string between the required start and end."
+},
+{
+"id": 110,
+"s": "Automata Theory",
+"q": "Consider the regular language L=(111+11111)^*. The minimum number of states in any DFA accepting this language is",
+"o": [
+"3",
+"5",
+"8",
+"9"
+],
+"a": 3,
+"w": "Lengths 1, 2, 4 and 7 cannot be made from 3s and 5s, and all lengths from 8 can. States 0 to 8 make 9."
+},
+{
+"id": 111,
+"s": "Automata Theory",
+"q": "Suppose a regular language L is closed under the operation halving, then the result would be",
+"o": [
+"1/4 L will be regular",
+"1/2 L will be regular",
+"1/8 L will be regular",
+"All of the mentioned"
+],
+"a": 3,
+"w": "Halving keeps a language regular, and it can be repeated, so 1/2, 1/4 and 1/8 all stay regular."
+},
+{
+"id": 112,
+"s": "Automata Theory",
+"q": "Which among the following cannot be accepted by a regular grammar?",
+"o": [
+"L is a set of numbers divisible by 2",
+"L is a set of binary complement",
+"L is a set of string with odd number of 0",
+"L is a set of 0^n 1^n"
+],
+"a": 3,
+"w": "Matching the number of 0s and 1s needs unlimited counting, which regular grammars cannot do."
+},
+{
+"id": 113,
+"s": "Automata Theory",
+"q": "If L1 and L2 are context free languages, which of the following is context free?",
+"o": [
+"L1*",
+"L2 U L1",
+"L1 . L2",
+"All of the mentioned"
+],
+"a": 3,
+"w": "Context-free languages are closed under union, concatenation and Kleene star, but not intersection."
+},
+{
+"id": 114,
+"s": "Data Structures",
+"q": "Which data structure best fits the Back button history in a web browser?",
+"o": [
+"Stack",
+"Queue",
+"Linked List",
+"Hash table"
+],
+"a": 0,
+"w": "Back returns to the most recent page first, which is last-in-first-out."
+},
+{
+"id": 115,
+"s": "Data Structures",
+"q": "When a pop() operation is called on an empty queue, what is the condition called?",
+"o": [
+"Overflow",
+"Underflow",
+"Syntax Error",
+"Garbage Value"
+],
+"a": 1,
+"w": "Removing from an empty structure is underflow. Adding to a full one is overflow."
+},
+{
+"id": 116,
+"s": "Data Structures",
+"q": "Given a binary tree with the following elements: 50, 25, 75, 10, 30, 60, 90. Which traversal technique will produce the following sequence? 10, 30, 25, 60, 90, 75, 50.",
+"o": [
+"Pre-order",
+"In-order",
+"Post-order",
+"Level order"
+],
+"a": 2,
+"w": "Postorder visits left subtree, right subtree and then the root, so the root 50 comes last."
+},
+{
+"id": 117,
+"s": "Data Structures",
+"q": "Which sorting algorithm has a time complexity of O(n log n) in the average and worst case?",
+"o": [
+"Bubble sort",
+"Insertion sort",
+"Merge sort",
+"Selection sort"
+],
+"a": 2,
+"w": "Merge sort always halves the input and merges in linear time, so even its worst case is O(n log n)."
+},
+{
+"id": 118,
+"s": "Data Structures",
+"q": "Which of the following statements about a linked list is true?",
+"o": [
+"It has a fixed size.",
+"Elements stored contiguously in memory.",
+"It allows for efficient random access.",
+"It consists of nodes linked by pointers."
+],
+"a": 3,
+"w": "Nodes can sit anywhere in memory and point to the next one, so the list can grow freely."
+},
+{
+"id": 119,
+"s": "Data Structures",
+"q": "Which type of linked list has its last node pointing to the first node?",
+"o": [
+"Singly linked list",
+"Doubly linked list",
+"Circular linked list",
+"Sparse linked list."
+],
+"a": 2,
+"w": "The last node links back to the first instead of to NULL, forming a ring."
+},
+{
+"id": 120,
+"s": "Data Structures",
+"q": "The decision version of the travelling salesman problem is:",
+"o": [
+"Solvable in linear time",
+"NP-complete",
+"Undecidable",
+"Solvable only by divide and conquer"
+],
+"a": 1,
+"w": "No polynomial-time algorithm is known, but a proposed route can be checked quickly. It is one of the classic NP-complete problems."
+},
+{
+"id": 121,
+"s": "Data Structures",
+"q": "With an adjacency list, the time complexity of depth first traversal of a graph is",
+"o": [
+"Θ(|V|+|E|)",
+"Θ(|V|)",
+"Θ(|E|)",
+"Θ(|V|*|E|)"
+],
+"a": 0,
+"w": "Every vertex is visited once and every edge is looked at a constant number of times."
+},
+{
+"id": 122,
+"s": "Data Structures",
+"q": "Visiting root node after visiting left and right sub-trees is called",
+"o": [
+"In-order Traversal",
+"Pre-order Traversal",
+"Post-order Traversal",
+"Level order"
+],
+"a": 2,
+"w": "\"Post\" means the root comes after both of its subtrees."
+},
+{
+"id": 123,
+"s": "Operating Systems",
+"q": "Which of the following is NOT a primary function of an operating system?",
+"o": [
+"Memory management",
+"Device management",
+"File management",
+"Database management"
+],
+"a": 3,
+"w": "Databases are managed by a separate program, the DBMS, which runs on top of the operating system."
+},
+{
+"id": 126,
+"s": "Operating Systems",
+"q": "The Dining Philosophers problem deadlocks when:",
+"o": [
+"Every philosopher holds the left chopstick and waits for the right one",
+"Only one philosopher is hungry",
+"One philosopher picks up the right chopstick first and the rest pick up the left first",
+"Philosophers pick up both chopsticks in one atomic step"
+],
+"a": 0,
+"w": "If each one holds a chopstick and waits for a neighbour, the waiting forms a circle and nobody can move."
+},
+{
+"id": 127,
+"s": "Operating Systems",
+"q": "With N philosophers and N chopsticks, how many philosophers can eat at the same time at most?",
+"o": [
+"1",
+"Floor(N/2)",
+"N-1",
+"N"
+],
+"a": 1,
+"w": "Each eater needs two chopsticks, so N chopsticks can feed at most half of the philosophers at once."
+},
+{
+"id": 128,
+"s": "Operating Systems",
+"q": "Which memory management technique allows for efficient utilization of memory by allocating memory in variable-sized blocks?",
+"o": [
+"Paging",
+"Segmentation",
+"Swapping",
+"Fragmentation"
+],
+"a": 1,
+"w": "Segments follow the program's logical parts, such as code and stack, so their sizes differ."
+},
+{
+"id": 130,
+"s": "Computer Organization",
+"q": "A processor has an instruction cache with a hit rate of 90% and an access time of 1 ns. If the cache miss penalty is 20 ns, what is the average memory access time?",
+"o": [
+"1.1 ns",
+"2 ns",
+"2.2 ns",
+"3 ns"
+],
+"a": 3,
+"w": "Average time = hit time + miss rate x miss penalty = 1 + 0.1 x 20 = 3 ns."
+},
+{
+"id": 131,
+"s": "Computer Organization",
+"q": "A computer system uses a direct-mapped cache with a cache size of 8 KB and a block size of 32 bytes. How many bits are needed for the cache index?",
+"o": [
+"5 bits",
+"7 bits",
+"8 bits",
+"11 bits"
+],
+"a": 2,
+"w": "8 KB / 32 B = 256 lines, and 2^8 = 256, so 8 index bits are needed."
+},
+{
+"id": 133,
+"s": "Computer Organization",
+"q": "Which addressing mode adds a constant offset to a base register to get the memory address?",
+"o": [
+"Immediate addressing mode",
+"Direct addressing mode",
+"Indirect addressing mode",
+"Base (displacement) addressing mode"
+],
+"a": 3,
+"w": "The address is base register + displacement, which suits record fields and stack variables."
+},
+{
+"id": 134,
+"s": "Computer Organization",
+"q": "A computer uses 32-bit virtual addresses and a 4 KB page size. How many entries does a single-level page table have?",
+"o": [
+"256 entries",
+"512 entries",
+"1024 entries",
+"1,048,576 entries (2^20)"
+],
+"a": 3,
+"w": "A 4 KB page uses 12 offset bits, leaving 20 bits for the page number: 2^20 entries."
+},
+{
+"id": 135,
+"s": "Computer Organization",
+"q": "In a pipelined processor, which hazard occurs when the current instruction depends on the result of a previous instruction that has not yet completed?",
+"o": [
+"Data hazard",
+"Control hazard",
+"Structural hazard",
+"Pipeline hazard"
+],
+"a": 0,
+"w": "The second instruction needs a value that is not ready yet. Forwarding or stalling fixes it."
+},
+{
+"id": 136,
+"s": "Computer Organization",
+"q": "Which cache mapping technique lets a memory block go into any cache line?",
+"o": [
+"Direct mapping",
+"Two-way set-associative mapping",
+"Four-way set-associative mapping",
+"Fully associative mapping"
+],
+"a": 3,
+"w": "Any block can go in any line, which avoids conflict misses but means comparing every tag."
+},
+{
+"id": 137,
+"s": "Computer Organization",
+"q": "Which technique is used to reduce the effect of memory latency in a pipelined processor?",
+"o": [
+"Branch prediction",
+"Instruction-level parallelism",
+"Out-of-order execution",
+"Loop unrolling"
+],
+"a": 2,
+"w": "While one instruction waits for memory, others whose data is ready can run ahead."
+},
+{
+"id": 138,
+"s": "Computer Organization",
+"q": "Which technique is used to minimize the impact of control hazards in a pipelined processor?",
+"o": [
+"Branch prediction",
+"Data forwarding",
+"Loop unrolling",
+"Out-of-order execution"
+],
+"a": 0,
+"w": "Guessing the branch lets fetching continue. Only a wrong guess costs cycles."
+},
+{
+"id": 139,
+"s": "Computer Organization",
+"q": "Example of immediate addressing mode is:",
+"o": [
+"MOV A, B",
+"ADD A, [B]",
+"SUB A, #10",
+"JMP LABEL"
+],
+"a": 2,
+"w": "The # marks a constant stored in the instruction itself, so no register or memory is read for it."
+},
+{
+"id": 140,
+"s": "Automata Theory",
+"q": "Which of the following is NOT a component of a formal language?",
+"o": [
+"Alphabet",
+"Syntax",
+"Semantics",
+"Compiler"
+],
+"a": 3,
+"w": "A compiler is a program that processes a language. It is not part of the language's definition."
+},
+{
+"id": 141,
+"s": "Automata Theory",
+"q": "Which type of automaton recognizes regular languages?",
+"o": [
+"Pushdown automaton (PDA)",
+"Finite automaton (FA)",
+"Turing machine (TM)",
+"Linear-bounded automaton (LBA)"
+],
+"a": 1,
+"w": "Regular languages need no memory beyond the current state, which is all a finite automaton has."
+},
+{
+"id": 142,
+"s": "Automata Theory",
+"q": "The Chomsky hierarchy classifies formal languages into how many levels?",
+"o": [
+"2",
+"3",
+"4",
+"5"
+],
+"a": 2,
+"w": "Type 0 (unrestricted), type 1 (context-sensitive), type 2 (context-free) and type 3 (regular)."
+},
+{
+"id": 143,
+"s": "Automata Theory",
+"q": "Which type of automaton has both a finite control unit and an unbounded tape?",
+"o": [
+"Finite automaton (FA)",
+"Pushdown automaton (PDA)",
+"Turing machine (TM)",
+"Mealy machine"
+],
+"a": 2,
+"w": "The unbounded tape that can be read and written is what gives a Turing machine its power."
+},
+{
+"id": 144,
+"s": "Automata Theory",
+"q": "The languages accepted by Turing machines are called:",
+"o": [
+"Regular languages",
+"Context-free languages",
+"Context-sensitive languages",
+"Recursively enumerable languages"
+],
+"a": 3,
+"w": "The machine halts and accepts strings in the language, but may run forever on strings outside it."
+},
+{
+"id": 148,
+"s": "Automata Theory",
+"q": "Which of the following is a regular expression for the language of all strings over {a, b} that contain at least one \"a\"?",
+"o": [
+"ab",
+"(ab)*",
+"(a+b)*",
+"(a+b)*a(a+b)*"
+],
+"a": 3,
+"w": "Anything, then one certain a, then anything. The other options can miss such strings or allow strings with no a."
+},
+{
+"id": 149,
+"s": "Automata Theory",
+"q": "Which type of automaton is used in lexical analysis for tokenizing source code?",
+"o": [
+"Finite automaton (FA)",
+"Pushdown automaton (PDA)",
+"Turing machine (TM)",
+"Linear-bounded automaton (LBA)"
+],
+"a": 0,
+"w": "Tokens such as names and numbers are described by regular expressions, which become finite automata."
+},
+{
+"id": 150,
+"s": "Database Systems",
+"q": "Typically, a database administrator (DBA) is responsible for:",
+"o": [
+"Schema definition",
+"Schema modification",
+"Granting of authorization for data access",
+"All of the above"
+],
+"a": 3,
+"w": "A DBA looks after the schema, changes to it, and who is allowed to use the data."
+},
+{
+"id": 151,
+"s": "Database Systems",
+"q": "Which of the following queries will retrieve students whose name has 'p' as the second letter?",
+"o": [
+"SELECT rollNo FROM student where name = 'p';",
+"SELECT rollNo FROM student where name LIKE 'p';",
+"SELECT rollNo FROM student where name LIKE '_p%';",
+"SELECT rollNo FROM student where name IN '_p%';"
+],
+"a": 2,
+"w": "In LIKE, _ matches exactly one character and % matches any number, so '_p%' puts p second."
+},
+{
+"id": 152,
+"s": "Database Systems",
+"q": "Consider these two sets of functional dependencies. Which statement is true?\nF = {A → C, AC → D, E → AD, E → H}\nG = {A → CD, E → AH}",
+"o": [
+"Only F covers G",
+"Only G covers F",
+"F and G are equivalent",
+"None of the above"
+],
+"a": 2,
+"w": "From F, A gives C and then D, and E gives A and H. From G every rule of F also follows. Each covers the other."
+},
+{
+"id": 153,
+"s": "Database Systems",
+"q": "To be conflict serializable, all transactions should follow",
+"o": [
+"Binary locking",
+"Two phase locking",
+"Binary Locking with wait-for graph",
+"None of the above"
+],
+"a": 1,
+"w": "Two-phase locking takes all locks before releasing any, which guarantees conflict serializability."
+},
+{
+"id": 155,
+"s": "Database Systems",
+"q": "Which of the following database models represents data as a collection of key-value pairs?",
+"o": [
+"Relational model",
+"Hierarchical model",
+"Network model",
+"Key-value (NoSQL) model"
+],
+"a": 3,
+"w": "Key-value stores such as Redis keep each value under a unique key, with no fixed table structure."
+},
+{
+"id": 156,
+"s": "Database Systems",
+"q": "Which SQL function is used to calculate the total number of records in a table?",
+"o": [
+"COUNT",
+"SUM",
+"AVG",
+"MAX"
+],
+"a": 0,
+"w": "COUNT(*) counts rows. SUM and AVG work on the values in a column."
+},
+{
+"id": 157,
+"s": "Data Structures",
+"q": "The prerequisite of the binary search algorithm is",
+"o": [
+"Array should be sorted in descending order",
+"Array should be randomly arranged",
+"Array should be sorted in ascending order",
+"None of these"
+],
+"a": 2,
+"w": "Halving the range only works if comparing with the middle tells you which side to keep."
+},
+{
+"id": 158,
+"s": "Data Structures",
+"q": "In a binary heap, what is the time complexity of deleting the maximum element?",
+"o": [
+"O(1)",
+"O(log n)",
+"O(n)",
+"O(n log n)"
+],
+"a": 1,
+"w": "Reading the maximum is O(1), but after removing it the last element must sink down up to log n levels."
+},
+{
+"id": 161,
+"s": "Data Structures",
+"q": "What is the amortized time complexity of appending to a dynamic array?",
+"o": [
+"O(1)",
+"O(log n)",
+"O(n)",
+"O(n^2)"
+],
+"a": 0,
+"w": "Most appends are O(1). Occasional doubling costs O(n), but spread over many appends it averages to O(1)."
+},
+{
+"id": 162,
+"s": "Data Structures",
+"q": "In a heap of n elements stored in an array (positions 1 to n), where are the leaf nodes?",
+"o": [
+"Positions 1 to floor(n/2)",
+"Positions floor(n/2)+1 to n",
+"Only at position n",
+"At every even position"
+],
+"a": 1,
+"w": "A node at i has a left child at 2i. Past floor(n/2) that would exceed n, so those nodes are leaves."
+},
+{
+"id": 163,
+"s": "Data Structures",
+"q": "A hash table is",
+"o": [
+"A structure used to implement stack and queue",
+"A structure used for storage",
+"A structure that maps values to keys",
+"A structure that maps keys to values"
+],
+"a": 3,
+"w": "You look up a key and the hash function leads you to its value."
+},
+{
+"id": 164,
+"s": "Data Structures",
+"q": "In a circular queue implemented with an array, how do you determine if the queue is full?",
+"o": [
+"(rear == front)",
+"(rear + 1) % size == front",
+"(rear - front) == size",
+"(front + size) % rear == 1"
+],
+"a": 1,
+"w": "One slot is kept empty so that \"full\" can be told apart from \"empty\", where rear equals front."
+},
+{
+"id": 165,
+"s": "Data Structures",
+"q": "Which of the following traversal algorithms ensures elements are visited in sorted order for a binary search tree?",
+"o": [
+"Pre-order",
+"Post-order",
+"In-order",
+"Level-order"
+],
+"a": 2,
+"w": "Left, node, right visits smaller values first, so a search tree comes out sorted."
+},
+{
+"id": 166,
+"s": "Data Structures",
+"q": "What is the maximum number of nodes in a binary tree with h levels?",
+"o": [
+"2^h - 1",
+"2^(h-1) - 1",
+"2^(h+1) - 1",
+"2^h"
+],
+"a": 0,
+"w": "Levels hold 1, 2, 4 and so on, which add up to 2^h - 1."
+},
+{
+"id": 167,
+"s": "Operating Systems",
+"q": "In a multithreaded environment, which of the following is used to avoid race conditions?",
+"o": [
+"Thread Pooling",
+"Mutex",
+"Paging",
+"Deadlock"
+],
+"a": 1,
+"w": "A mutex lets one thread at a time touch the shared data."
+},
+{
+"id": 168,
+"s": "Operating Systems",
+"q": "In a two-level directory structure, which of the following is true?",
+"o": [
+"Files in different directories can have the same name",
+"Files in the same directory can have the same name",
+"Directories cannot have subdirectories",
+"Each user can only have one file"
+],
+"a": 0,
+"w": "Each user has a separate directory, so the same file name can be used by different users."
+},
+{
+"id": 169,
+"s": "Operating Systems",
+"q": "A system is said to be in a deadlock state when:",
+"o": [
+"All processes are blocked",
+"Processes are waiting for resources held by each other",
+"CPU utilization is 0%",
+"Processes are in ready state"
+],
+"a": 1,
+"w": "Each process waits for something another one holds, so none of them can continue."
+},
+{
+"id": 171,
+"s": "Operating Systems",
+"q": "In a system with multiple processes, which synchronization mechanism ensures mutual exclusion?",
+"o": [
+"Semaphore",
+"Paging",
+"Spooling",
+"Deadlock"
+],
+"a": 0,
+"w": "A binary semaphore lets one process in and makes the rest wait."
+},
+{
+"id": 172,
+"s": "Operating Systems",
+"q": "Consider a paging system with a page size of 4 KB. How many bits are used for the offset in a 32-bit address?",
+"o": [
+"10 bits",
+"12 bits",
+"14 bits",
+"16 bits"
+],
+"a": 1,
+"w": "4 KB = 2^12 bytes, so 12 bits pick a byte inside the page."
+},
+{
+"id": 173,
+"s": "Operating Systems",
+"q": "What is the primary purpose of an operating system?",
+"o": [
+"To enable direct hardware control",
+"To manage system resources",
+"To compile programs",
+"To act as a debugger"
+],
+"a": 1,
+"w": "It shares the CPU, memory and devices among programs and gives them a simple interface."
+},
+{
+"id": 174,
+"s": "Operating Systems",
+"q": "Which of the following is an example of a process scheduling algorithm?",
+"o": [
+"Round Robin",
+"Bubble sort",
+"DFS",
+"Quick sort"
+],
+"a": 0,
+"w": "Round Robin gives each process a turn. The others are sorting or searching algorithms."
+},
+{
+"id": 175,
+"s": "Computer Organization",
+"q": "A CPU has a clock cycle time of 2 ns and executes a program with 1 billion instructions. The CPI of the processor is 1.5. What is the total execution time?",
+"o": [
+"3 s",
+"1 s",
+"2 s",
+"0.5 s"
+],
+"a": 0,
+"w": "10^9 instructions x 1.5 cycles x 2 ns = 3 seconds."
+},
+{
+"id": 176,
+"s": "Computer Organization",
+"q": "In a 4-way set associative cache, the total cache size is 64 KB and block size is 16 bytes. What is the number of sets in the cache?",
+"o": [
+"256",
+"1024",
+"2048",
+"512"
+],
+"a": 1,
+"w": "64 KB / 16 B = 4096 lines, and 4096 / 4 ways = 1024 sets."
+},
+{
+"id": 177,
+"s": "Computer Organization",
+"q": "Which of the following addressing modes is used in the instruction MOV AX, [BX]?",
+"o": [
+"Register Addressing",
+"Direct Addressing",
+"Register Indirect Addressing",
+"Immediate Addressing"
+],
+"a": 2,
+"w": "The brackets mean BX holds the address of the data, not the data itself."
+},
+{
+"id": 178,
+"s": "Computer Organization",
+"q": "A computer has a 32-bit virtual address space and 4 KB pages. If each page table entry is 4 bytes, how big is the page table?",
+"o": [
+"8 MB",
+"16 MB",
+"4 MB",
+"32 MB"
+],
+"a": 2,
+"w": "2^32 / 2^12 = 2^20 entries, and 2^20 x 4 bytes = 4 MB."
+},
+{
+"id": 179,
+"s": "Computer Organization",
+"q": "In a pipelined processor, the instruction throughput increases because",
+"o": [
+"Each instruction uses fewer resources",
+"Multiple instructions are executed simultaneously",
+"The clock cycle time is reduced",
+"The instruction set is simplified"
+],
+"a": 1,
+"w": "Several instructions are in different stages at once. Each single one still takes about the same time."
+},
+{
+"id": 180,
+"s": "Computer Organization",
+"q": "If a CPU has 4 registers and 32 instructions, how many bits are required for the opcode?",
+"o": [
+"4",
+"5",
+"3",
+"6"
+],
+"a": 1,
+"w": "2^5 = 32, so 5 bits can tell 32 instructions apart. The number of registers does not matter here."
+},
+{
+"id": 181,
+"s": "Computer Organization",
+"q": "A system has a 32 KB 2-way set associative cache and a block size of 16 bytes. How many sets does the cache have?",
+"o": [
+"1024",
+"2048",
+"4096",
+"8192"
+],
+"a": 0,
+"w": "32 KB / 16 B = 2048 lines, and 2048 / 2 ways = 1024 sets."
+},
+{
+"id": 182,
+"s": "Computer Organization",
+"q": "A system uses a direct-mapped cache with 512 blocks and a block size of 32 bytes. What is the size of the tag field for a 32-bit memory address?",
+"o": [
+"19 bits",
+"18 bits",
+"17 bits",
+"16 bits"
+],
+"a": 1,
+"w": "512 blocks need 9 index bits and 32 bytes need 5 offset bits: 32 - 9 - 5 = 18."
+},
+{
+"id": 184,
+"s": "Computer Organization",
+"q": "Which of the following techniques is used to handle branch hazards?",
+"o": [
+"Instruction Prefetch",
+"Branch Prediction",
+"Delayed Branch",
+"Both branch prediction and delayed branch"
+],
+"a": 3,
+"w": "Prediction guesses the outcome, and a delayed branch fills the slot after it with useful work."
+},
+{
+"id": 185,
+"s": "Database Systems",
+"q": "Which of the following is a key feature of a relational database?",
+"o": [
+"Data is stored as objects",
+"Data is stored in the form of tables",
+"Data is stored in XML format",
+"Data is stored as scripts"
+],
+"a": 1,
+"w": "Tables of rows and columns, linked through keys, are what \"relational\" refers to."
+},
+{
+"id": 186,
+"s": "Database Systems",
+"q": "Given a relation R(A, B, C) with functional dependencies A→B and B→C, which of the following is the candidate key?",
+"o": [
+"A",
+"B",
+"C",
+"AB"
+],
+"a": 0,
+"w": "A gives B and B gives C, so A alone fixes everything. AB is a superkey too, but it is not minimal."
+},
+{
+"id": 187,
+"s": "Database Systems",
+"q": "Which SQL command is used to remove a table from a database?",
+"o": [
+"DELETE",
+"REMOVE",
+"DROP",
+"ERASE"
+],
+"a": 2,
+"w": "DROP TABLE removes the table and its structure. DELETE only removes rows."
+},
+{
+"id": 188,
+"s": "Database Systems",
+"q": "Which of the following properties ensures that a database transaction is completed or entirely rolled back?",
+"o": [
+"Consistency",
+"Durability",
+"Atomicity",
+"Isolation"
+],
+"a": 2,
+"w": "Atomicity is all or nothing."
+},
+{
+"id": 189,
+"s": "Database Systems",
+"q": "What is the role of the primary key in a database?",
+"o": [
+"To uniquely identify a record in a table",
+"To store large data",
+"To index the table",
+"To allow duplicate records"
+],
+"a": 0,
+"w": "Its values must be unique and never NULL, so each one points to exactly one row."
+},
+{
+"id": 190,
+"s": "Database Systems",
+"q": "A schedule is said to be conflict serializable if:",
+"o": [
+"It can be transformed into a serial schedule by swapping non-conflicting operations",
+"It allows concurrent execution of all transactions",
+"It maintains the ACID properties of transactions",
+"It ensures no deadlocks occur"
+],
+"a": 0,
+"w": "If swapping neighbouring non-conflicting operations gives a serial schedule, the two are conflict equivalent."
+},
+{
+"id": 192,
+"s": "Data Structures",
+"q": "Consider a B+ tree with order 4. What is the maximum number of keys that can be stored in a node?",
+"o": [
+"2",
+"3",
+"4",
+"5"
+],
+"a": 1,
+"w": "A node of order m has up to m children, separated by m - 1 keys."
+},
+{
+"id": 195,
+"s": "Automata Theory",
+"q": "Finite automata requires minimum ______ number of stacks.",
+"o": [
+"1",
+"0",
+"2",
+"None of the mentioned"
+],
+"a": 1,
+"w": "A finite automaton has no stack. One stack makes a PDA, and two match a Turing machine."
+},
+{
+"id": 197,
+"s": "Automata Theory",
+"q": "The Grammar can be defined as: G=(V, Σ, p, S). In the given definition, what does S represents?",
+"o": [
+"Accepting State",
+"Starting Variable",
+"Sensitive Grammar",
+"None of these"
+],
+"a": 1,
+"w": "V is the variables, Σ the terminals, p the productions and S the start variable."
+},
+{
+"id": 198,
+"s": "Automata Theory",
+"q": "The closure property of context free grammar includes:",
+"o": [
+"Kleene",
+"Concatenation",
+"Union",
+"All of the mentioned"
+],
+"a": 3,
+"w": "Joining two context-free grammars with a new start rule gives union, concatenation or star."
+},
+{
+"id": 199,
+"s": "Automata Theory",
+"q": "Compared with a single-tape Turing machine, a multitape Turing machine is:",
+"o": [
+"More powerful",
+"Less powerful",
+"Equally powerful",
+"None of the mentioned"
+],
+"a": 2,
+"w": "One tape can simulate many tapes with some slowdown. More tapes add speed, not power."
+},
+{
+"id": 200,
+"s": "Automata Theory",
+"q": "A turing machine that is able to simulate other turing machines:",
+"o": [
+"Nested Turing machines",
+"Universal Turing machine",
+"Counter machine",
+"None of the mentioned"
+],
+"a": 1,
+"w": "It reads a description of another machine from its tape and runs it, much like a stored-program computer."
+},
+{
+"id": 201,
+"s": "Automata Theory",
+"q": "Which of the following statements are false?",
+"o": [
+"Every recursive language is recursively enumerable",
+"Recursively enumerable language may not be recursive",
+"Recursive languages may not be recursively enumerable",
+"None of the mentioned"
+],
+"a": 2,
+"w": "Every recursive language is recursively enumerable, so saying it may not be is false."
+},
+{
+"id": 202,
+"s": "Automata Theory",
+"q": "If L is a recursive language, its complement L' is:",
+"o": [
+"Recursive",
+"Recursively enumerable but not recursive",
+"Never recursive",
+"None of the mentioned"
+],
+"a": 0,
+"w": "Swap the accept and reject answers of the machine that always halts and you decide the complement."
+},
+{
+"id": 203,
+"s": "Data Structures",
+"q": "State True or False\ni) Binary search is used for searching in a sorted array\nii) The time complexity of binary search is O(log n)",
+"o": [
+"True, True",
+"False, True",
+"True, False",
+"False, False"
+],
+"a": 0,
+"w": "Binary search needs sorted data, and it halves the range each step, giving O(log n)."
+},
+{
+"id": 204,
+"s": "Data Structures",
+"q": "What can be said about the array representation of a circular queue when it contains only one element?",
+"o": [
+"FRONT = REAR + 1",
+"FRONT = REAR - 1",
+"FRONT = REAR = NULL",
+"None of these"
+],
+"a": 3,
+"w": "With one element, front and rear both point to that element, so FRONT = REAR and neither is NULL."
+},
+{
+"id": 205,
+"s": "Data Structures",
+"q": "+ A* - BCD is a prefix expression. If A, B, C, D have value 5, 4, 2, 3 respectively the expression evaluates to",
+"o": [
+"13",
+"7",
+"11",
+"15"
+],
+"a": 2,
+"w": "Read it as A + (B - C) * D = 5 + (4 - 2) * 3 = 11."
+},
+{
+"id": 206,
+"s": "Data Structures",
+"q": "Which of the following can be the sequence of nodes examined in binary search tree while searching for key 88?",
+"o": [
+"90, 40, 65, 50, 88",
+"90, 110, 80, 85, 88",
+"190, 60, 90, 85, 88",
+"65, 140, 80, 70, 88"
+],
+"a": 2,
+"w": "Each step must stay within the limits set so far. In 190, 60, 90, 85, 88 every node fits between its limits."
+},
+{
+"id": 207,
+"s": "Data Structures",
+"q": "The data structure that is used to implement recursion is",
+"o": [
+"Binary Tree",
+"Stack",
+"Queue",
+"All of the above"
+],
+"a": 1,
+"w": "Each call is pushed with its variables and return address, and popped when it returns."
+},
+{
+"id": 208,
+"s": "Data Structures",
+"q": "If we want to find the last node of a linked list, then the correct coding is",
+"o": [
+"if(temp->link != NULL) temp = temp->link",
+"if(temp->data = num) temp = temp->link",
+"while(temp->link != NULL) temp = temp->link",
+"while(temp->link != data) temp = temp->link"
+],
+"a": 2,
+"w": "Keep moving while there is a next node. An if would move only once."
+},
+{
+"id": 209,
+"s": "Data Structures",
+"q": "A hashing function which stores colliding items together in linked lists is:",
+"o": [
+"Separate chaining",
+"Linear hashing with collision detection",
+"Universal hashing",
+"Linear hashing"
+],
+"a": 0,
+"w": "Each bucket holds a linked list, so colliding keys simply join the same list."
+},
+{
+"id": 210,
+"s": "Data Structures",
+"q": "For merging two sorted lists of size m and n into a sorted list of size m+n, we required comparisons of",
+"o": [
+"O(m)",
+"O(n)",
+"O(m+n)",
+"O(log m + log n)"
+],
+"a": 2,
+"w": "Each comparison places one element, so at most m + n - 1 comparisons are needed."
+},
+{
+"id": 211,
+"s": "Operating Systems",
+"q": "The advantage of Round Robin CPU Scheduling over Shortest Job First Scheduling is",
+"o": [
+"Better average turn around time",
+"Better average response time",
+"Both better turnaround and better response time",
+"Neither better turnaround nor better response time"
+],
+"a": 1,
+"w": "Everyone gets a turn soon, so response is quick. SJF still gives the best average turnaround time."
+},
+{
+"id": 212,
+"s": "Operating Systems",
+"q": "The first fit, best fit and worst fit are strategies to select a",
+"o": [
+"Process from a queue to put in memory",
+"Free hole from a set of available holes",
+"Processor to run the next process",
+"All of the above"
+],
+"a": 1,
+"w": "They decide which free block of memory a new process should get."
+},
+{
+"id": 213,
+"s": "Operating Systems",
+"q": "For a page size of 200 words, What is the page number and offset for a logical address of 1142?",
+"o": [
+"5, 142",
+"2, 142",
+"6, 142",
+"7, 140"
+],
+"a": 0,
+"w": "1142 / 200 = 5 with remainder 142, so page 5 and offset 142."
+},
+{
+"id": 214,
+"s": "Operating Systems",
+"q": "A counting semaphore was initialized to 9. Then 27P operations and 23V operations were completed on this semaphore. The resulting value of the semaphore is",
+"o": [
+"0",
+"5",
+"7",
+"13"
+],
+"a": 1,
+"w": "Each P subtracts 1 and each V adds 1: 9 - 27 + 23 = 5."
+},
+{
+"id": 215,
+"s": "Operating Systems",
+"q": "External fragmentation exists when?",
+"o": [
+"Enough total memory exists to satisfy a request but it is not contiguous",
+"The total memory is insufficient to satisfy a request",
+"a request cannot be satisfied even when the total memory is free",
+"None of the mentioned"
+],
+"a": 0,
+"w": "The free memory is split into scattered holes. Compaction or paging solves this."
+},
+{
+"id": 216,
+"s": "Operating Systems",
+"q": "Which of the following algorithms is used to avoid deadlock?",
+"o": [
+"Dynamic Programming algorithm",
+"Primality algorithms",
+"Banker's algorithm",
+"Deadlock algorithm"
+],
+"a": 2,
+"w": "Before granting a request it checks that all processes could still finish."
+},
+{
+"id": 217,
+"s": "Operating Systems",
+"q": "Which of the following component does not belong to PCB (Process Control Block)?",
+"o": [
+"CPU registers",
+"CPU scheduling information",
+"Accounting information",
+"Operating System information"
+],
+"a": 3,
+"w": "A PCB describes one process: registers, scheduling and accounting data. It does not describe the whole system."
+},
+{
+"id": 219,
+"s": "Computer Organization",
+"q": "In pipelining, what is a structural hazard?",
+"o": [
+"Occurs when instructions are dependent on each other",
+"Occurs when there are insufficient resources to execute instructions simultaneously",
+"Occurs when control signals are misinterpreted",
+"Occurs when there is a conflict in data values"
+],
+"a": 1,
+"w": "Two instructions want the same hardware in the same cycle, for example a single memory port."
+},
+{
+"id": 220,
+"s": "Computer Organization",
+"q": "Pipelining can introduce hazards in CPU execution. Which of the following is NOT a hazard typically encountered in pipelined architectures?",
+"o": [
+"Structural hazard",
+"Data hazard",
+"Control hazard",
+"Logical hazard"
+],
+"a": 3,
+"w": "The three pipeline hazards are structural, data and control."
+},
+{
+"id": 221,
+"s": "Computer Organization",
+"q": "What does Register Transfer Logic (RTL) primarily deal with?",
+"o": [
+"Data transmission between CPU and memory",
+"Data transfer between registers within the CPU",
+"Communication between peripheral devices",
+"Data processing algorithms"
+],
+"a": 1,
+"w": "RTL describes a design as data moving between registers and the logic in between."
+},
+{
+"id": 222,
+"s": "Computer Organization",
+"q": "A CPU has a clock speed of 2 GHz. How long does an instruction that needs 4 clock cycles take?",
+"o": [
+"0.5 ns",
+"2 ns",
+"4 ns",
+"8 ns"
+],
+"a": 1,
+"w": "At 2 GHz a cycle is 0.5 ns, so 4 cycles take 2 ns."
+},
+{
+"id": 223,
+"s": "Computer Organization",
+"q": "Which hazards exist between these two instructions in a pipeline? The first register is the destination.\nADD R4, R2, R8\nADD R4, R7, R4",
+"o": [
+"RAW only",
+"WAR only",
+"WAW only",
+"Both RAW and WAW"
+],
+"a": 3,
+"w": "The second reads R4 after the first writes it (RAW), and both write R4 (WAW)."
+},
+{
+"id": 224,
+"s": "Computer Organization",
+"q": "An addressing mode in which the location of the data is contained within the mnemonic is known as",
+"o": [
+"Immediate addressing mode",
+"Implied addressing mode",
+"Register addressing mode",
+"Direct addressing mode"
+],
+"a": 1,
+"w": "Instructions such as CLC or RET need no operand field because the opcode already says what to use."
+},
+{
+"id": 225,
+"s": "Computer Organization",
+"q": "CISC stands for -",
+"o": [
+"Complex Instruction Set Computer",
+"Complete Instruction Sequential Compilation",
+"Complex Instruction Sequential Compiler",
+"None of the above"
+],
+"a": 0,
+"w": "CISC packs more work into each instruction, while RISC keeps instructions simple."
+},
+{
+"id": 226,
+"s": "Computer Organization",
+"q": "When we perform subtraction on -7 and -5 the answer in 2's complement form is",
+"o": [
+"11110",
+"1110",
+"1010",
+"0010"
+],
+"a": 1,
+"w": "-7 - (-5) = -2, and 2 is 0010. Invert and add 1 to get 1110."
+},
+{
+"id": 227,
+"s": "Computer Organization",
+"q": "The instruction cycle involves:",
+"o": [
+"Fetch, Decode, Execute",
+"Fetch, Store, Execute",
+"Load, Execute, Store",
+"Decode, Execute, Store"
+],
+"a": 0,
+"w": "Get the instruction, work out what it means, carry it out, and repeat."
+},
+{
+"id": 228,
+"s": "Automata Theory",
+"q": "The regular expression denoting the set of all strings NOT containing two consecutive 0's is given by",
+"o": [
+"(0+10)*",
+"(0+10)*(ε+1)",
+"(1+01)*(ε+0)",
+"(ε+0)(101)*(ε+0)"
+],
+"a": 2,
+"w": "Every 0 inside is followed by a 1, and one 0 may stand at the very end."
+},
+{
+"id": 229,
+"s": "Automata Theory",
+"q": "The minimal FA accepting the set of all strings over alphabets {0,1} that have three consecutive 0's has",
+"o": [
+"4 states",
+"5 states",
+"6 states",
+"None"
+],
+"a": 0,
+"w": "The states remember zero, one, two or three 0s in a row, and the last one accepts forever."
+},
+{
+"id": 230,
+"s": "Automata Theory",
+"q": "The class NP is NOT known to be closed under which operation?",
+"o": [
+"Union",
+"Intersection",
+"Kleene closure",
+"Complement"
+],
+"a": 3,
+"w": "If NP were closed under complement, then NP = co-NP, which is a famous open question."
+},
+{
+"id": 231,
+"s": "Automata Theory",
+"q": "A type 0 or unrestricted grammar",
+"o": [
+"Generates all the sets that are accepted by Halting Turing Machines but not by all Turing Machines",
+"Generates all the sets accepted by the class of Turing Machines",
+"Generates sets that are not regular languages",
+"None of these"
+],
+"a": 1,
+"w": "Type 0 grammars generate exactly the languages that Turing machines accept."
+},
+{
+"id": 232,
+"s": "Automata Theory",
+"q": "Which of the following statement is True?",
+"o": [
+"Every Regular Grammar is CFG",
+"Every CFG is Regular Grammar",
+"Every CSG is CFG",
+"None of these"
+],
+"a": 0,
+"w": "Regular grammars only use a limited form of the rules that context-free grammars allow."
+},
+{
+"id": 233,
+"s": "Automata Theory",
+"q": "The Tree which represents the derivations in a CFG is called",
+"o": [
+"Parse tree",
+"Derivation Tree",
+"Both parse tree and derivation tree",
+"None"
+],
+"a": 2,
+"w": "They are two names for the same tree showing how a string is derived."
+},
+{
+"id": 235,
+"s": "Automata Theory",
+"q": "When L and L' happen to be recursively enumerable, here L is:",
+"o": [
+"Context-free",
+"Regular",
+"Recursive",
+"Context-sensitive"
+],
+"a": 2,
+"w": "Run both machines side by side. One must accept, so you always get an answer."
+},
+{
+"id": 236,
+"s": "Database Systems",
+"q": "Consider the relation R(A, B, C, D, E) and the functional dependency set F={AB→C, B→D, C→E}. What is the highest normal form of the relation R?",
+"o": [
+"1NF",
+"2NF",
+"3NF",
+"BCNF"
+],
+"a": 0,
+"w": "The key is AB, but B -> D uses only part of it. That partial dependency rules out 2NF."
+},
+{
+"id": 237,
+"s": "Database Systems",
+"q": "What is the meaning of following SQL query?\nSELECT name FROM student WHERE mobileNo LIKE '%0%0%';",
+"o": [
+"List of student name whose mobile number begins with two 0's",
+"List of student name whose mobile number's second digit and fourth digit are 0.",
+"List of student name whose mobile number starting and ending with two 0's",
+"List of student name whose mobile number contain two 0's"
+],
+"a": 3,
+"w": "% matches anything, including nothing, so there must be at least two 0s somewhere."
+},
+{
+"id": 238,
+"s": "Database Systems",
+"q": "Which one of the following statements is NOT correct about the B+ tree data structure used for creating an index of a relational database table?",
+"o": [
+"B+ Tree is a height-balanced tree.",
+"Non-leaf nodes have pointers to data records.",
+"Key values in each node are kept in sorted order.",
+"Each leaf node has a pointer to the next leaf node."
+],
+"a": 1,
+"w": "In a B+ tree only the leaves point to records. Inner nodes just guide the search."
+},
+{
+"id": 239,
+"s": "Database Systems",
+"q": "Which of the following is a DML command?",
+"o": [
+"DELETE",
+"CREATE",
+"ALTER",
+"DROP"
+],
+"a": 0,
+"w": "DELETE changes data (DML). CREATE, ALTER and DROP change structure (DDL)."
+},
+{
+"id": 240,
+"s": "Database Systems",
+"q": "Consider the relation R (A, B, C, D, E) and the functional dependency set F = {AB→CD, ABC→E, C→A}. How many candidate keys are possible for the relation R?",
+"o": [
+"1",
+"2",
+"3",
+"4"
+],
+"a": 1,
+"w": "AB gives everything, and since C -> A, BC does too. The keys are AB and BC."
+},
+{
+"id": 241,
+"s": "Automata Theory",
+"q": "Which of the following is NOT a regular expression?",
+"o": [
+"(a+b)*",
+"a*b*",
+"a^nb^n",
+"ab"
+],
+"a": 2,
+"w": "Equal counts of a and b cannot be written with union, concatenation and star."
+},
+{
+"id": 242,
+"s": "Computer Organization",
+"q": "What is the smallest unit of data in a computer?",
+"o": [
+"Byte",
+"Bit",
+"Word",
+"Nibble"
+],
+"a": 1,
+"w": "A bit is a single 0 or 1. A nibble is 4 bits and a byte is 8."
+},
+{
+"id": 243,
+"s": "Data Structures",
+"q": "Which data structure uses a Last-In, First-Out (LIFO) approach?",
+"o": [
+"Queue",
+"Stack",
+"Linked List",
+"Tree"
+],
+"a": 1,
+"w": "The newest item leaves first, like a stack of plates."
+},
+{
+"id": 246,
+"s": "Data Structures",
+"q": "Which data structure is best suited for representing hierarchical relationships?",
+"o": [
+"Array",
+"Linked List",
+"Stack",
+"Tree"
+],
+"a": 3,
+"w": "Each node has one parent and any number of children, just like folders."
+},
+{
+"id": 247,
+"s": "Computer Organization",
+"q": "What does the acronym 'CPU' stand for?",
+"o": [
+"Central Processing Unit",
+"Computer Peripheral Unit",
+"Control Program Unit",
+"Central Programming Unit"
+],
+"a": 0,
+"w": "The CPU fetches, decodes and executes instructions."
+},
+{
+"id": 248,
+"s": "Operating Systems",
+"q": "What is the role of a process scheduler in an operating system?",
+"o": [
+"To manage files",
+"To allocate CPU time to processes",
+"To control input/output devices",
+"To write data to memory"
+],
+"a": 1,
+"w": "It chooses which ready process gets the CPU and for how long."
+},
+{
+"id": 250,
+"s": "Database Systems",
+"q": "What is the purpose of an index in a database?",
+"o": [
+"To store large amounts of data",
+"To speed up data retrieval",
+"To enforce data integrity",
+"To define relationships between tables"
+],
+"a": 1,
+"w": "It works like the index of a book: jump to the right place instead of scanning everything."
+},
+{
+"id": 251,
+"s": "Data Structures",
+"q": "Which of the following is a linear data structure?",
+"o": [
+"Graph",
+"Tree",
+"Array",
+"Heap"
+],
+"a": 2,
+"w": "Array elements follow one another in a line. Trees, graphs and heaps branch."
+},
+{
+"id": 252,
+"s": "Computer Organization",
+"q": "What is the purpose of a cache memory in a computer system?",
+"o": [
+"To store the operating system",
+"To hold data that is frequently accessed",
+"To execute arithmetic operations",
+"To control peripheral devices"
+],
+"a": 1,
+"w": "A small, fast memory near the CPU saves many slow trips to main memory."
+},
+{
+"id": 253,
+"s": "Operating Systems",
+"q": "What is a deadlock in the context of operating systems?",
+"o": [
+"A program that is not responding",
+"A situation where two or more processes are blocked indefinitely",
+"An error in the file system",
+"A hardware failure"
+],
+"a": 1,
+"w": "Each one waits for another in the group, so nobody can go on."
+},
+{
+"id": 254,
+"s": "Automata Theory",
+"q": "What is the role of a parser in compiler design?",
+"o": [
+"To generate code",
+"To optimize code",
+"To check for syntax errors",
+"To manage memory"
+],
+"a": 2,
+"w": "It checks whether the tokens follow the grammar and usually builds a parse tree."
+},
+{
+"id": 255,
+"s": "Database Systems",
+"q": "What is the purpose of a foreign key in a database?",
+"o": [
+"To uniquely identify a record in a table",
+"To establish a link between two tables",
+"To store numerical data",
+"To delete records from a table"
+],
+"a": 1,
+"w": "It refers to a key in another table, so a row can point to a related row."
+},
+{
+"id": 256,
+"s": "Data Structures",
+"q": "What is the worst-case time complexity for searching an element in a sorted array using binary search?",
+"o": [
+"O(n)",
+"O(log n)",
+"O(1)",
+"O(n^2)"
+],
+"a": 1,
+"w": "The range halves at each step, so about log2(n) comparisons are enough."
+},
+{
+"id": 257,
+"s": "Computer Organization",
+"q": "What is the purpose of the instruction register (IR) in a CPU?",
+"o": [
+"To store data",
+"To perform calculations",
+"To hold the currently executing instruction",
+"To control the system clock"
+],
+"a": 2,
+"w": "The instruction stays in IR while it is decoded and executed. The PC holds the next address."
+},
+{
+"id": 258,
+"s": "Operating Systems",
+"q": "What is a thread in the context of operating systems?",
+"o": [
+"A program",
+"A lightweight process",
+"A file",
+"A network connection"
+],
+"a": 1,
+"w": "Threads run separately but share the memory of their process, so they are cheap to create."
+},
+{
+"id": 260,
+"s": "Database Systems",
+"q": "What is the purpose of normalization in database design?",
+"o": [
+"To make the database faster",
+"To reduce data redundancy",
+"To improve data security",
+"To increase data storage capacity"
+],
+"a": 1,
+"w": "Each fact is stored once, which saves space and prevents contradictory copies."
+},
+{
+"id": 261,
+"s": "Data Structures",
+"q": "Which of the following data structures is best suited for implementing a priority queue?",
+"o": [
+"Array",
+"Linked List",
+"Heap",
+"Stack"
+],
+"a": 2,
+"w": "A heap inserts and removes the top priority in O(log n)."
+},
+{
+"id": 262,
+"s": "Computer Organization",
+"q": "What is the purpose of the program counter (PC) in a CPU?",
+"o": [
+"To store data",
+"To perform calculations",
+"To hold the address of the next instruction",
+"To control the system clock"
+],
+"a": 2,
+"w": "It moves on after each fetch, and a jump or branch loads it with a new address."
+},
+{
+"id": 263,
+"s": "Operating Systems",
+"q": "What is the difference between a process and a thread?",
+"o": [
+"A process is part of a thread",
+"A thread is part of a process",
+"They are the same thing",
+"They are unrelated"
+],
+"a": 1,
+"w": "A process contains one or more threads that share its memory."
+},
+{
+"id": 264,
+"s": "Automata Theory",
+"q": "Which of the following is NOT a component of a context-free grammar?",
+"o": [
+"Terminals",
+"Non-terminals",
+"States",
+"Production rules"
+],
+"a": 2,
+"w": "A context-free grammar has terminals, non-terminals, productions and a start symbol. States belong to automata."
+},
+{
+"id": 265,
+"s": "Database Systems",
+"q": "What is the purpose of SQL?",
+"o": [
+"To write programs",
+"To manage computer resources",
+"To interact with databases",
+"To design websites"
+],
+"a": 2,
+"w": "SQL is used to define, query and change the data in relational databases."
+},
+{
+"id": 266,
+"s": "Data Structures",
+"q": "What is the advantage of using a linked list over an array?",
+"o": [
+"Faster access to elements",
+"Less memory usage",
+"Dynamic size",
+"Easier to sort"
+],
+"a": 2,
+"w": "A linked list grows one node at a time, without choosing a size or copying everything."
+},
+{
+"id": 267,
+"s": "Computer Organization",
+"q": "What is the function of a decoder in a CPU?",
+"o": [
+"To store data",
+"To perform calculations",
+"To convert instructions into control signals",
+"To control the system clock"
+],
+"a": 2,
+"w": "It turns the opcode bits into the signals that switch on the right hardware."
+},
+{
+"id": 268,
+"s": "Operating Systems",
+"q": "What is the purpose of a page table in virtual memory?",
+"o": [
+"To store data",
+"To map virtual addresses to physical addresses",
+"To allocate CPU time to processes",
+"To manage files"
+],
+"a": 1,
+"w": "It stores which physical frame holds each virtual page."
+},
+{
+"id": 269,
+"s": "Automata Theory",
+"q": "What is the difference between a deterministic and a non-deterministic finite automaton?",
+"o": [
+"They are the same thing",
+"A DFA can have multiple transitions for the same input symbol",
+"An NFA can have multiple transitions for the same input symbol",
+"They recognize different types of languages"
+],
+"a": 2,
+"w": "An NFA may offer several next states for one symbol, but both accept the same set of languages."
+},
+{
+"id": 270,
+"s": "Database Systems",
+"q": "What is the purpose of a transaction in a database?",
+"o": [
+"To read data",
+"To write data",
+"To ensure atomicity and consistency of data operations",
+"To create tables"
+],
+"a": 2,
+"w": "Related changes succeed together or not at all, so the data stays correct."
+},
+{
+"id": 271,
+"s": "Automata Theory",
+"q": "Which of the following is true about the language L = {a^n b^n | n >= 0}?",
+"o": [
+"It is regular",
+"It is context-free but not regular",
+"It is context-sensitive but not context-free",
+"It is not context-sensitive"
+],
+"a": 1,
+"w": "A PDA can push each a and pop one per b. A finite automaton cannot count that far."
+},
+{
+"id": 272,
+"s": "Database Systems",
+"q": "Which of the following is NOT a type of join in SQL?",
+"o": [
+"INNER JOIN",
+"OUTER JOIN",
+"CENTER JOIN",
+"LEFT JOIN"
+],
+"a": 2,
+"w": "SQL has INNER, LEFT, RIGHT, FULL and CROSS joins, but no CENTER join."
+},
+{
+"id": 273,
+"s": "Data Structures",
+"q": "Which of the following is NOT a characteristic of a good hash function?",
+"o": [
+"It should be deterministic",
+"It should distribute keys uniformly over the hash table",
+"It should be easy to compute",
+"It should produce the same hash value for different keys"
+],
+"a": 3,
+"w": "Giving different keys the same value is a collision, which a good hash function keeps rare."
+},
+{
+"id": 274,
+"s": "Computer Organization",
+"q": "What is the purpose of a multiplexer?",
+"o": [
+"To store data",
+"To perform calculations",
+"To select one input from multiple inputs",
+"To control the system clock"
+],
+"a": 2,
+"w": "Its select lines choose which input is passed to the single output."
+},
+{
+"id": 277,
+"s": "Database Systems",
+"q": "Which of the following is NOT a type of constraint in SQL?",
+"o": [
+"PRIMARY KEY",
+"FOREIGN KEY",
+"UNIQUE",
+"JOIN"
+],
+"a": 3,
+"w": "JOIN combines tables in a query. Constraints are rules on what a table may store."
+},
+{
+"id": 278,
+"s": "Data Structures",
+"q": "What is the time complexity of inserting an element into a sorted array?",
+"o": [
+"O(1)",
+"O(log n)",
+"O(n)",
+"O(n log n)"
+],
+"a": 2,
+"w": "Finding the place takes O(log n), but shifting later elements to make room takes O(n)."
+},
+{
+"id": 279,
+"s": "Computer Organization",
+"q": "What is the purpose of pipelining in a CPU?",
+"o": [
+"To store data",
+"To perform calculations",
+"To improve instruction throughput",
+"To control the system clock"
+],
+"a": 2,
+"w": "A new instruction can finish almost every cycle, although each one still takes several."
+},
+{
+"id": 281,
+"s": "Automata Theory",
+"q": "What is the language generated by the following grammar?\nS -> aSb | ε",
+"o": [
+"{a^n b^n | n >= 0}",
+"{a^n b^m | n, m >= 0}",
+"{a^n | n >= 0}",
+"{b^n | n >= 0}"
+],
+"a": 0,
+"w": "Each use of the rule adds one a and one b, and ε stops it, so the counts are equal."
+},
+{
+"id": 282,
+"s": "Database Systems",
+"q": "Which of the following is NOT a type of database model?",
+"o": [
+"Relational",
+"Hierarchical",
+"Network",
+"Sequential"
+],
+"a": 3,
+"w": "Sequential describes how a file is read. The others are ways to model a database."
+},
+{
+"id": 283,
+"s": "Data Structures",
+"q": "What is the time complexity of searching for an element in a binary search tree in the worst case?",
+"o": [
+"O(1)",
+"O(log n)",
+"O(n)",
+"O(n log n)"
+],
+"a": 2,
+"w": "If keys arrive in sorted order the tree becomes a chain, and every node may be visited."
+},
+{
+"id": 285,
+"s": "Operating Systems",
+"q": "What is the purpose of a virtual machine?",
+"o": [
+"To manage files",
+"To allocate CPU time to processes",
+"To create an isolated environment for running software",
+"To write data to memory"
+],
+"a": 2,
+"w": "Software inside it behaves as if it had its own computer, separate from the host."
+},
+{
+"id": 286,
+"s": "Automata Theory",
+"q": "Which of the following is true about the pumping lemma for regular languages?",
+"o": [
+"It can be used to prove that a language is regular",
+"It can be used to prove that a language is not regular",
+"It can be used to prove that a language is context-free",
+"It can be used to prove that a language is not context-free"
+],
+"a": 1,
+"w": "If a language cannot be pumped it is not regular. Passing the test does not prove it is regular."
+},
+{
+"id": 287,
+"s": "Database Systems",
+"q": "Which of the following is NOT a type of data anomaly?",
+"o": [
+"Insertion anomaly",
+"Update anomaly",
+"Deletion anomaly",
+"Normalization anomaly"
+],
+"a": 3,
+"w": "Insertion, update and deletion anomalies come from redundancy. Normalization is the cure."
+},
+{
+"id": 290,
+"s": "Operating Systems",
+"q": "What is the purpose of a system call?",
+"o": [
+"To manage files",
+"To allocate CPU time to processes",
+"To allow applications to request services from the kernel",
+"To write data to memory"
+],
+"a": 2,
+"w": "Programs cannot touch hardware directly, so they ask the kernel, for example with read or fork."
+},
+{
+"id": 291,
+"s": "Automata Theory",
+"q": "Which of the following is the most powerful type of automaton?",
+"o": [
+"Finite Automaton",
+"Pushdown Automaton",
+"Turing Machine",
+"None of the above"
+],
+"a": 2,
+"w": "It accepts everything that the other automata accept, and more."
+},
+{
+"id": 294,
+"s": "Computer Organization",
+"q": "What is the purpose of a floating-point unit (FPU) in a CPU?",
+"o": [
+"To store integers",
+"To perform floating-point arithmetic",
+"To control the system clock",
+"To manage memory"
+],
+"a": 1,
+"w": "It has special circuits for numbers with fractions, which would be slow in software."
+},
+{
+"id": 295,
+"s": "Operating Systems",
+"q": "What is the purpose of a mutex in concurrent programming?",
+"o": [
+"To manage files",
+"To allocate CPU time to processes",
+"To protect shared resources from concurrent access",
+"To write data to memory"
+],
+"a": 2,
+"w": "A thread locks it before using the shared data and unlocks it afterwards."
+},
+{
+"id": 296,
+"s": "Automata Theory",
+"q": "Which of the following is true about the relationship between context-free languages and regular languages?",
+"o": [
+"All regular languages are context-free",
+"All context-free languages are regular",
+"Regular languages and context-free languages are the same",
+"There is no relationship between them"
+],
+"a": 0,
+"w": "A finite automaton is a PDA that ignores its stack."
+},
+{
+"id": 297,
+"s": "Database Systems",
+"q": "What is the purpose of a view in a database?",
+"o": [
+"To store data",
+"To provide a customized view of the data",
+"To improve query performance",
+"To manage user access"
+],
+"a": 1,
+"w": "A view is a saved query that shows chosen rows and columns, like a virtual table."
+},
+{
+"id": 298,
+"s": "Data Structures",
+"q": "Which of the following is NOT a tree traversal algorithm?",
+"o": [
+"Preorder",
+"Inorder",
+"Postorder",
+"Bubblesort"
+],
+"a": 3,
+"w": "Bubble sort is a sorting algorithm."
+},
+{
+"id": 299,
+"s": "Computer Organization",
+"q": "What is the purpose of a bus in a computer system?",
+"o": [
+"To store data",
+"To perform calculations",
+"To provide a communication pathway between different components",
+"To control the system clock"
+],
+"a": 2,
+"w": "Shared wires carry data, addresses and control signals between the parts."
+},
+{
+"id": 300,
+"s": "Operating Systems",
+"q": "What is the purpose of a shell in an operating system?",
+"o": [
+"To manage files",
+"To allocate CPU time to processes",
+"To provide a command-line interface for users",
+"To write data to memory"
+],
+"a": 2,
+"w": "The shell reads your commands and asks the kernel to run them."
+},
+{
+"id": 301,
+"s": "Automata Theory",
+"q": "Which of the following is NOT a type of grammar in the Chomsky hierarchy?",
+"o": [
+"Regular Grammar",
+"Context-Free Grammar",
+"Semantic Grammar",
+"Unrestricted Grammar"
+],
+"a": 2,
+"w": "The four types are unrestricted, context-sensitive, context-free and regular."
+},
+{
+"id": 302,
+"s": "Automata Theory",
+"q": "Which automaton is used to recognize context-free languages?",
+"o": [
+"Finite State Machine",
+"Pushdown Automaton",
+"Turing Machine",
+"Linear Bounded Automaton"
+],
+"a": 1,
+"w": "Its stack lets it match nested structure, such as brackets."
+},
+{
+"id": 303,
+"s": "Database Systems",
+"q": "Which SQL command is used to remove a record from a table?",
+"o": [
+"REMOVE",
+"DELETE",
+"DROP",
+"TRUNCATE"
+],
+"a": 1,
+"w": "DELETE with a WHERE clause removes chosen rows. TRUNCATE empties the table and DROP removes it."
+},
+{
+"id": 304,
+"s": "Database Systems",
+"q": "Which type of database model organizes data into tables with rows and columns?",
+"o": [
+"Hierarchical",
+"Relational",
+"Network",
+"Object-Oriented"
+],
+"a": 1,
+"w": "Each table is a relation: rows are tuples and columns are attributes."
+},
+{
+"id": 306,
+"s": "Data Structures",
+"q": "What is the worst-case time complexity of quicksort?",
+"o": [
+"O(n log n)",
+"O(n^2)",
+"O(n)",
+"O(log n)"
+],
+"a": 1,
+"w": "If the pivot is always the smallest or largest value, each split removes only one element."
+},
+{
+"id": 307,
+"s": "Computer Organization",
+"q": "What is the primary function of the ALU in a CPU?",
+"o": [
+"Store instructions",
+"Perform arithmetic and logical operations",
+"Control input and output devices",
+"Manage system memory"
+],
+"a": 1,
+"w": "Adding, subtracting, comparing and AND/OR/NOT all happen in the ALU."
+},
+{
+"id": 309,
+"s": "Operating Systems",
+"q": "Which scheduling algorithm selects the process with the shortest burst time first?",
+"o": [
+"Round Robin",
+"First-Come, First-Served",
+"Shortest Job Next",
+"Priority Scheduling"
+],
+"a": 2,
+"w": "Shortest Job Next gives the lowest average waiting time but needs to know the burst times."
+},
+{
+"id": 310,
+"s": "Operating Systems",
+"q": "Which memory management technique divides memory into fixed-size blocks?",
+"o": [
+"Paging",
+"Segmentation",
+"Swapping",
+"Compaction"
+],
+"a": 0,
+"w": "Pages and frames have one fixed size. Segments vary in size."
+},
+{
+"id": 311,
+"s": "Automata Theory",
+"q": "Which of the following problems is undecidable?",
+"o": [
+"Checking if a regular language is empty",
+"Checking if a context-free language is ambiguous",
+"Checking if a string belongs to a regular language",
+"Checking if a finite automaton is deterministic"
+],
+"a": 1,
+"w": "No algorithm can tell for every context-free grammar whether some string has two parse trees."
+},
+{
+"id": 312,
+"s": "Automata Theory",
+"q": "A Turing machine is more powerful than a pushdown automaton because:",
+"o": [
+"It has a finite number of states",
+"It has a tape with unlimited length",
+"It can only recognize regular languages",
+"It has a stack for memory storage"
+],
+"a": 1,
+"w": "It can go back and rewrite any place on an endless tape. A stack shows only its top."
+},
+{
+"id": 313,
+"s": "Database Systems",
+"q": "Which normal form ensures that there are no partial dependencies?",
+"o": [
+"First Normal Form (1NF)",
+"Second Normal Form (2NF)",
+"Third Normal Form (3NF)",
+"Boyce-Codd Normal Form (BCNF)"
+],
+"a": 1,
+"w": "2NF needs every non-key attribute to depend on the whole key."
+},
+{
+"id": 318,
+"s": "Computer Organization",
+"q": "Which type of cache is closest to the CPU and has the lowest latency?",
+"o": [
+"L1 Cache",
+"L2 Cache",
+"L3 Cache",
+"Main Memory"
+],
+"a": 0,
+"w": "L1 is built into each core and is the smallest and fastest. L2 and L3 are larger and slower."
+},
+{
+"id": 319,
+"s": "Operating Systems",
+"q": "Which of the following is a deadlock prevention technique?",
+"o": [
+"Mutual exclusion",
+"Circular wait",
+"Hold and wait",
+"Resource allocation ordering"
+],
+"a": 3,
+"w": "If everyone requests resources in the same numbered order, a circular wait cannot form. The others are deadlock conditions."
+},
+{
+"id": 320,
+"s": "Operating Systems",
+"q": "What is the primary purpose of virtual memory?",
+"o": [
+"To increase the CPU speed",
+"To allow the execution of larger programs than the physical memory allows",
+"To improve file system performance",
+"To store temporary files"
+],
+"a": 1,
+"w": "Only the needed parts sit in RAM and the rest waits on disk."
+},
+{
+"id": 321,
+"s": "Automata Theory",
+"q": "Which of the following languages is NOT regular?",
+"o": [
+"The set of all strings over {a, b} containing an even number of a’s",
+"The set of all palindromes over {a, b}",
+"The set of all strings over {a, b} of length 3",
+"The empty language"
+],
+"a": 1,
+"w": "A finite automaton cannot remember an unlimited first half to compare with the second."
+},
+{
+"id": 322,
+"s": "Automata Theory",
+"q": "Which machine can recognize only regular languages?",
+"o": [
+"Pushdown Automaton",
+"Turing Machine",
+"Finite State Automaton",
+"Linear Bounded Automaton"
+],
+"a": 2,
+"w": "The other machines have extra memory and accept more than the regular languages."
+},
+{
+"id": 323,
+"s": "Database Systems",
+"q": "Which SQL clause is used to filter results after aggregation?",
+"o": [
+"WHERE",
+"GROUP BY",
+"HAVING",
+"ORDER BY"
+],
+"a": 2,
+"w": "WHERE filters rows before grouping. HAVING filters the groups afterwards."
+},
+{
+"id": 324,
+"s": "Database Systems",
+"q": "Which of the following is a feature of NoSQL databases?",
+"o": [
+"Fixed schema",
+"Relational structure",
+"Scalability and flexibility",
+"Normalization"
+],
+"a": 2,
+"w": "They spread easily over many servers and do not demand a fixed schema."
+},
+{
+"id": 326,
+"s": "Data Structures",
+"q": "What is the time complexity of searching in a balanced binary search tree?",
+"o": [
+"O(n)",
+"O(log n)",
+"O(n log n)",
+"O(1)"
+],
+"a": 1,
+"w": "Balance keeps the height near log n, and each comparison goes down one level."
+},
+{
+"id": 328,
+"s": "Computer Organization",
+"q": "Which of the following is NOT a characteristic of RISC architecture?",
+"o": [
+"Fixed-length instructions",
+"Load-store architecture",
+"Complex addressing modes",
+"Large number of registers"
+],
+"a": 2,
+"w": "RISC keeps addressing simple. Complex addressing modes are typical of CISC."
+},
+{
+"id": 329,
+"s": "Operating Systems",
+"q": "Which scheduling algorithm gives each process a fixed time slot in cyclic order?",
+"o": [
+"First Come First Serve (FCFS)",
+"Round Robin",
+"Shortest Job First (SJF)",
+"Priority Scheduling"
+],
+"a": 1,
+"w": "Each process runs for one time slice and then goes to the back of the queue."
+},
+{
+"id": 330,
+"s": "Operating Systems",
+"q": "Which of the following is NOT a valid page replacement algorithm?",
+"o": [
+"FIFO",
+"LRU",
+"Optimal",
+"SCAN"
+],
+"a": 3,
+"w": "SCAN is a disk scheduling algorithm. The others choose which page to replace."
+},
+{
+"id": 332,
+"s": "Automata Theory",
+"q": "What is the pumping lemma used for in context-free languages?",
+"o": [
+"To prove a language is regular",
+"To prove a language is context-free",
+"To prove a language is not context-free",
+"To construct a grammar"
+],
+"a": 2,
+"w": "Showing that a long string cannot be pumped proves the language is not context-free."
+},
+{
+"id": 333,
+"s": "Database Systems",
+"q": "Which SQL command is used to retrieve data from a database?",
+"o": [
+"INSERT",
+"UPDATE",
+"SELECT",
+"DELETE"
+],
+"a": 2,
+"w": "SELECT reads data. The others change it."
+},
+{
+"id": 339,
+"s": "Operating Systems",
+"q": "What is a process in an operating system?",
+"o": [
+"A program in execution",
+"A file stored on disk",
+"A hardware component",
+"A network connection"
+],
+"a": 0,
+"w": "A program is a file on disk. It becomes a process when it is loaded and running."
+},
+{
+"id": 341,
+"s": "Automata Theory",
+"q": "Which of the following describes a context-sensitive language?",
+"o": [
+"Recognized by a finite automaton",
+"Recognized by a pushdown automaton",
+"Recognized by a linear bounded automaton",
+"Recognized by a Turing machine"
+],
+"a": 2,
+"w": "An LBA is a Turing machine limited to tape about as long as its input."
+},
+{
+"id": 342,
+"s": "Automata Theory",
+"q": "What does a grammar with only productions of the form A -> a and A -> aB generate?",
+"o": [
+"Context-free languages",
+"Regular languages",
+"Context-sensitive languages",
+"Recursively enumerable languages"
+],
+"a": 1,
+"w": "This is the right-linear form, which generates exactly the regular languages (without the empty string)."
+},
+{
+"id": 344,
+"s": "Database Systems",
+"q": "Which SQL command is used to modify existing data in a table?",
+"o": [
+"CREATE",
+"ALTER",
+"UPDATE",
+"DROP"
+],
+"a": 2,
+"w": "UPDATE changes rows. ALTER changes the structure of the table."
+},
+{
+"id": 345,
+"s": "Data Structures",
+"q": "What is the advantage of a linked list over an array?",
+"o": [
+"Random access",
+"Efficient insertion and deletion",
+"Contiguous memory allocation",
+"Faster searching"
+],
+"a": 1,
+"w": "Once you are at the node, only a few pointers change and nothing is shifted."
+},
+{
+"id": 346,
+"s": "Data Structures",
+"q": "What is the time complexity of inserting an element at the beginning of a singly linked list?",
+"o": [
+"O(n)",
+"O(log n)",
+"O(1)",
+"O(n log n)"
+],
+"a": 2,
+"w": "Point the new node to the old head and move the head. The length does not matter."
+},
+{
+"id": 348,
+"s": "Computer Organization",
+"q": "What is pipelining in computer architecture?",
+"o": [
+"A technique for storing data in a pipeline",
+"A technique for overlapping the execution of instructions",
+"A technique for controlling memory access",
+"A technique for managing input/output devices"
+],
+"a": 1,
+"w": "Like an assembly line, the next instruction starts before the last one is finished."
+},
+{
+"id": 352,
+"s": "Automata Theory",
+"q": "What is the Chomsky hierarchy used for?",
+"o": [
+"To classify programming languages",
+"To classify formal languages and their grammars",
+"To optimize database queries",
+"To design computer architectures"
+],
+"a": 1,
+"w": "It orders grammars by power, from regular up to unrestricted."
+},
+{
+"id": 354,
+"s": "Database Systems",
+"q": "What does ACID properties ensure in a database transaction?",
+"o": [
+"Speed, reliability, consistency, durability",
+"Atomicity, consistency, isolation, durability",
+"Access, control, integrity, data",
+"Availability, capacity, indexing, distribution"
+],
+"a": 1,
+"w": "All or nothing, valid states only, no interference, and committed data stays."
+},
+{
+"id": 355,
+"s": "Data Structures",
+"q": "Which data structure is best suited for implementing a queue?",
+"o": [
+"Stack",
+"Linked List",
+"Binary Tree",
+"Graph"
+],
+"a": 1,
+"w": "With pointers to both ends, adding at the rear and removing at the front are both O(1)."
+},
+{
+"id": 356,
+"s": "Data Structures",
+"q": "What is the time complexity of searching in a hash table (average case)?",
+"o": [
+"O(n)",
+"O(log n)",
+"O(1)",
+"O(n log n)"
+],
+"a": 2,
+"w": "The hash leads straight to the bucket. Many collisions can push it to O(n)."
+},
+{
+"id": 357,
+"s": "Computer Organization",
+"q": "What is the function of the control unit in a CPU?",
+"o": [
+"To perform arithmetic operations",
+"To manage data storage",
+"To control the sequence of operations",
+"To manage input/output devices"
+],
+"a": 2,
+"w": "It directs the other parts by sending control signals at the right time."
+},
+{
+"id": 358,
+"s": "Computer Organization",
+"q": "What is the purpose of an interrupt in a computer system?",
+"o": [
+"To store data",
+"To signal an event that requires immediate attention",
+"To control memory access",
+"To manage network connections"
+],
+"a": 1,
+"w": "The CPU pauses, saves its place, runs the handler and then carries on."
+},
+{
+"id": 359,
+"s": "Operating Systems",
+"q": "What is a semaphore used for in operating systems?",
+"o": [
+"To manage files",
+"To synchronize processes",
+"To control memory access",
+"To manage network connections"
+],
+"a": 1,
+"w": "Processes wait and signal through it to share resources safely."
+},
+{
+"id": 360,
+"s": "Operating Systems",
+"q": "What is the purpose of paging in memory management?",
+"o": [
+"To allocate contiguous memory blocks",
+"To divide memory into fixed-size blocks for efficient allocation",
+"To manage disk space",
+"To control network traffic"
+],
+"a": 1,
+"w": "Any free frame fits any page, so memory need not be contiguous."
+},
+{
+"id": 361,
+"s": "Automata Theory",
+"q": "Which of the following is true about a deterministic finite automaton (DFA)?",
+"o": [
+"A DFA can have multiple transitions for the same symbol from a state",
+"A DFA can recognize context-free languages",
+"A DFA has exactly one transition per input symbol from each state",
+"A DFA can recognize more languages than a non-deterministic finite automaton (NFA)"
+],
+"a": 2,
+"w": "One clear next state per symbol is what makes it deterministic."
+},
+{
+"id": 362,
+"s": "Automata Theory",
+"q": "Which of the following statements is correct about a Turing machine?",
+"o": [
+"It has a finite memory",
+"It can only recognize regular languages",
+"It consists of an infinite tape and a finite control unit",
+"It cannot perform computations beyond a finite automaton"
+],
+"a": 2,
+"w": "The control unit moves over the tape, reading, writing and changing state."
+},
+{
+"id": 363,
+"s": "Database Systems",
+"q": "Which of the following is a property of a transaction in a database system?",
+"o": [
+"Atomicity",
+"Redundancy",
+"Indexing",
+"Data Replication"
+],
+"a": 0,
+"w": "Atomicity is the A in ACID. The others are not transaction properties."
+},
+{
+"id": 364,
+"s": "Database Systems",
+"q": "Which of the following SQL commands is used to create a new table?",
+"o": [
+"ALTER",
+"INSERT",
+"CREATE",
+"DROP"
+],
+"a": 2,
+"w": "CREATE TABLE names the table, its columns and their types."
+},
+{
+"id": 365,
+"s": "Data Structures",
+"q": "Which of the following data structures allows insertion and deletion at both ends?",
+"o": [
+"Queue",
+"Stack",
+"Deque",
+"Heap"
+],
+"a": 2,
+"w": "Deque is short for double-ended queue."
+},
+{
+"id": 366,
+"s": "Data Structures",
+"q": "Which sorting algorithm has the worst-case time complexity of O(n^2)?",
+"o": [
+"Merge Sort",
+"Counting Sort",
+"Bubble Sort",
+"Heap Sort"
+],
+"a": 2,
+"w": "On reversed input it compares and swaps nearly every pair. The others avoid quadratic time in n."
+},
+{
+"id": 368,
+"s": "Computer Organization",
+"q": "What is the function of the memory management unit (MMU)?",
+"o": [
+"Control the CPU speed",
+"Translate logical addresses to physical addresses",
+"Perform arithmetic calculations",
+"Control external devices"
+],
+"a": 1,
+"w": "The MMU does this translation on every access, helped by the TLB."
+},
+{
+"id": 369,
+"s": "Operating Systems",
+"q": "Which of the following is a necessary condition for deadlock?",
+"o": [
+"Mutual exclusion",
+"Interrupt handling",
+"Multithreading",
+"Context switching"
+],
+"a": 0,
+"w": "Deadlock needs mutual exclusion, hold and wait, no preemption and circular wait, all at once."
+},
+{
+"id": 370,
+"s": "Operating Systems",
+"q": "Which of the following is used to keep track of processes in memory?",
+"o": [
+"Process Control Block (PCB)",
+"Page Table",
+"Cache Memory",
+"Kernel Stack"
+],
+"a": 0,
+"w": "It stores the ID, state, registers and memory information of a process."
+},
+{
+"id": 371,
+"s": "Automata Theory",
+"q": "Which of the following is an example of a non-regular language?",
+"o": [
+"a*b*",
+"(ab)*",
+"a^n b^n",
+"a+b+"
+],
+"a": 2,
+"w": "It needs equal numbers of a and b, and finite automata cannot count without limit."
+},
+{
+"id": 372,
+"s": "Automata Theory",
+"q": "What is the role of a start symbol in a context-free grammar?",
+"o": [
+"To terminate the derivation",
+"To begin the derivation",
+"To represent a terminal symbol",
+"To represent an epsilon production"
+],
+"a": 1,
+"w": "Every derivation starts from it and replaces non-terminals until only terminals are left."
+},
+{
+"id": 374,
+"s": "Database Systems",
+"q": "What is a transaction in a database?",
+"o": [
+"A single SQL query",
+"A sequence of operations treated as a single logical unit",
+"A data backup process",
+"A data migration process"
+],
+"a": 1,
+"w": "Moving money is the classic case: the debit and the credit must both happen or neither."
+},
+{
+"id": 375,
+"s": "Data Structures",
+"q": "Which data structure is used to implement a depth-first search (DFS) algorithm?",
+"o": [
+"Queue",
+"Stack",
+"Linked List",
+"Heap"
+],
+"a": 1,
+"w": "It goes deep and returns to the latest branching point. Recursion uses the call stack in the same way."
+},
+{
+"id": 376,
+"s": "Data Structures",
+"q": "What is the purpose of a heap data structure?",
+"o": [
+"To store data in a linear fashion",
+"To provide efficient access to the minimum or maximum element",
+"To implement a hash table",
+"To manage network connections"
+],
+"a": 1,
+"w": "The smallest or largest element is always at the root."
+},
+{
+"id": 378,
+"s": "Computer Organization",
+"q": "What is the difference between RISC and CISC architectures?",
+"o": [
+"RISC uses more complex instructions than CISC",
+"RISC uses fewer and simpler instructions than CISC",
+"RISC is used for servers, and CISC is used for desktops",
+"There is no difference between them"
+],
+"a": 1,
+"w": "RISC uses many simple, uniform instructions. CISC does more work in each one."
+},
+{
+"id": 379,
+"s": "Operating Systems",
+"q": "What is the purpose of a context switch in an operating system?",
+"o": [
+"To switch between different user accounts",
+"To save the state of one process and load the state of another",
+"To manage network connections",
+"To control memory access"
+],
+"a": 1,
+"w": "This lets many processes take turns on one CPU."
+},
+{
+"id": 380,
+"s": "Operating Systems",
+"q": "What is thrashing in an operating system?",
+"o": [
+"A situation where a process is running too fast",
+"A situation where a process spends more time paging than executing",
+"A situation where a process is waiting for input",
+"A situation where the CPU is idle"
+],
+"a": 1,
+"w": "There are too few frames, so pages are swapped constantly and little real work gets done."
+},
+{
+"id": 381,
+"s": "Automata Theory",
+"q": "Which of the following is an example of a non-regular language?",
+"o": [
+"The set of all strings containing an even number of 0s",
+"The set of all strings of length n over {a, b}",
+"The set of all palindromes over {a, b}",
+"The set of all strings that contain 'ab' as a substring"
+],
+"a": 2,
+"w": "Comparing the two halves needs unlimited memory. The others need only a fixed number of states."
+},
+{
+"id": 382,
+"s": "Automata Theory",
+"q": "What is the primary difference between a pushdown automaton (PDA) and a finite automaton?",
+"o": [
+"A PDA has a finite number of states",
+"A PDA has an additional stack for memory storage",
+"A PDA can only recognize regular languages",
+"A PDA cannot be deterministic"
+],
+"a": 1,
+"w": "The stack lets it handle nesting and matching counts."
+},
+{
+"id": 383,
+"s": "Database Systems",
+"q": "Which normal form eliminates transitive dependencies?",
+"o": [
+"First Normal Form (1NF)",
+"Second Normal Form (2NF)",
+"Third Normal Form (3NF)",
+"Boyce-Codd Normal Form (BCNF)"
+],
+"a": 2,
+"w": "In 3NF, non-key attributes may not depend on other non-key attributes."
+},
+{
+"id": 384,
+"s": "Database Systems",
+"q": "Which of the following is NOT a valid type of join in SQL?",
+"o": [
+"INNER JOIN",
+"OUTER JOIN",
+"FULL JOIN",
+"PARTIAL JOIN"
+],
+"a": 3,
+"w": "SQL has no PARTIAL JOIN."
+},
+{
+"id": 388,
+"s": "Computer Organization",
+"q": "Which type of memory is non-volatile?",
+"o": [
+"RAM",
+"Cache",
+"ROM",
+"Register"
+],
+"a": 2,
+"w": "ROM keeps its contents without power. RAM, cache and registers lose theirs."
+},
+{
+"id": 389,
+"s": "Operating Systems",
+"q": "Which scheduling algorithm is used in real-time operating systems?",
+"o": [
+"Round Robin",
+"Shortest Job Next",
+"First Come First Serve",
+"Priority Scheduling"
+],
+"a": 3,
+"w": "Urgent tasks must run first to meet their deadlines."
+},
+{
+"id": 390,
+"s": "Operating Systems",
+"q": "Which of the following is NOT a function of an operating system?",
+"o": [
+"Process management",
+"Memory management",
+"Compiling programs",
+"File system management"
+],
+"a": 2,
+"w": "Compiling is done by a separate program, the compiler."
+},
+{
+"id": 392,
+"s": "Automata Theory",
+"q": "What is the closure property of regular languages under intersection?",
+"o": [
+"The intersection may fail to be regular.",
+"The intersection of two regular languages is always regular.",
+"The intersection is never regular.",
+"The intersection is always finite."
+],
+"a": 1,
+"w": "Run both automata at once with the product construction. The result is still a finite automaton."
+},
+{
+"id": 393,
+"s": "Database Systems",
+"q": "What is the purpose of a stored procedure in a database?",
+"o": [
+"To store static data",
+"To execute a precompiled set of SQL statements",
+"To manage user access levels",
+"To optimize network connections"
+],
+"a": 1,
+"w": "It is kept in the database under a name and can be called again and again."
+},
+{
+"id": 394,
+"s": "Database Systems",
+"q": "What is data warehousing primarily used for?",
+"o": [
+"Real-time transaction processing",
+"Analytical processing and decision support",
+"Managing individual user accounts",
+"Implementing network security protocols"
+],
+"a": 1,
+"w": "It gathers history from many systems so that trends can be analysed."
+},
+{
+"id": 396,
+"s": "Data Structures",
+"q": "What is the purpose of a binary search tree?",
+"o": [
+"To store data in a random order",
+"To provide efficient searching, insertion, and deletion operations",
+"To implement a hash table",
+"To manage network connections"
+],
+"a": 1,
+"w": "Smaller keys go left and larger go right, so each step skips a subtree."
+},
+{
+"id": 399,
+"s": "Operating Systems",
+"q": "What is the purpose of a file system in an operating system?",
+"o": [
+"To manage processes",
+"To organize and manage files and directories",
+"To control memory access",
+"To manage network connections"
+],
+"a": 1,
+"w": "It turns raw disk blocks into named files and folders."
+},
+{
+"id": 400,
+"s": "Operating Systems",
+"q": "What is the purpose of a device driver in an operating system?",
+"o": [
+"To manage system security",
+"To enable communication between the operating system and hardware devices",
+"To control memory allocation",
+"To manage network traffic"
+],
+"a": 1,
+"w": "It translates general requests from the OS into commands for one particular device."
+},
+{
+"id": 401,
+"s": "Automata Theory",
+"q": "Which of the following problems is undecidable?",
+"o": [
+"Checking whether a given DFA accepts all strings over its alphabet",
+"Checking whether a given CFG generates a particular string",
+"Checking whether a given Turing machine halts on all inputs",
+"Checking whether a given NFA can be converted to a DFA"
+],
+"a": 2,
+"w": "This is the halting problem again, only for all inputs, and it cannot be decided."
+},
+{
+"id": 402,
+"s": "Automata Theory",
+"q": "Which of the following grammars generates a regular language?",
+"o": [
+"Left-linear grammar",
+"Context-free grammar",
+"Context-sensitive grammar",
+"Unrestricted grammar"
+],
+"a": 0,
+"w": "Left-linear and right-linear grammars generate exactly the regular languages."
+},
+{
+"id": 403,
+"s": "Database Systems",
+"q": "Which type of index stores pointers to the actual data records?",
+"o": [
+"Clustered index",
+"Non-clustered index",
+"Full-text index",
+"Primary index"
+],
+"a": 1,
+"w": "A clustered index sets the order of the rows themselves. A non-clustered one is separate and points to them."
+},
+{
+"id": 404,
+"s": "Database Systems",
+"q": "Which of the following SQL constraints ensures that a column cannot have duplicate values?",
+"o": [
+"CHECK",
+"FOREIGN KEY",
+"UNIQUE",
+"DEFAULT"
+],
+"a": 2,
+"w": "UNIQUE rejects repeated values. CHECK tests a condition and DEFAULT fills in missing values."
+},
+{
+"id": 406,
+"s": "Data Structures",
+"q": "What is the advantage of a self-balancing binary search tree?",
+"o": [
+"Faster than hash tables for lookups",
+"Maintains O(log n) operations",
+"Uses less memory than arrays",
+"Does not require rebalancing"
+],
+"a": 1,
+"w": "Rotations keep the height low, so even sorted input stays fast."
+},
+{
+"id": 408,
+"s": "Computer Organization",
+"q": "Which addressing mode uses a direct address of the operand in memory?",
+"o": [
+"Immediate",
+"Register",
+"Direct",
+"Indirect"
+],
+"a": 2,
+"w": "The instruction contains the memory address itself."
+},
+{
+"id": 409,
+"s": "Operating Systems",
+"q": "Which type of scheduling is used in multi-programming systems to allow multiple processes to execute concurrently?",
+"o": [
+"Batch Scheduling",
+"Preemptive Scheduling",
+"Non-Preemptive Scheduling",
+"Priority Scheduling"
+],
+"a": 1,
+"w": "The OS can interrupt a running process to give others a turn."
+},
+{
+"id": 411,
+"s": "Automata Theory",
+"q": "Which of the following describes a pushdown automaton (PDA)?",
+"o": [
+"It has a finite number of states and no memory.",
+"It has a finite number of states and a stack.",
+"It has an infinite tape for memory.",
+"It has a queue for memory."
+],
+"a": 1,
+"w": "The stack adds simple last-in-first-out memory to the finite control."
+},
+{
+"id": 412,
+"s": "Automata Theory",
+"q": "What is the significance of the Church-Turing thesis?",
+"o": [
+"It defines the limits of regular languages.",
+"It defines the limits of context-free languages.",
+"It states that any effectively computable function can be computed by a Turing machine.",
+"It classifies all programming languages."
+],
+"a": 2,
+"w": "It is a widely accepted claim, not a provable theorem, because \"effectively computable\" is an informal idea."
+},
+{
+"id": 413,
+"s": "Database Systems",
+"q": "What is the purpose of a trigger in a database?",
+"o": [
+"To store static data.",
+"To automatically execute a set of SQL statements in response to specific events.",
+"To manage user access levels.",
+"To optimize network connections."
+],
+"a": 1,
+"w": "It fires by itself on events such as INSERT, UPDATE or DELETE."
+},
+{
+"id": 414,
+"s": "Database Systems",
+"q": "What is the purpose of data mining?",
+"o": [
+"To manage real-time transactions.",
+"To discover patterns and relationships in large datasets.",
+"To implement network security protocols.",
+"To manage individual user accounts."
+],
+"a": 1,
+"w": "It searches large data for useful patterns that nobody spelled out in advance."
+},
+{
+"id": 415,
+"s": "Data Structures",
+"q": "What is the advantage of using a priority queue?",
+"o": [
+"It provides random access to elements.",
+"It allows efficient retrieval of the highest or lowest priority element.",
+"It stores data in a linear fashion.",
+"It implements a hash table."
+],
+"a": 1,
+"w": "The next most important item is always ready to be taken."
+},
+{
+"id": 416,
+"s": "Data Structures",
+"q": "What is the purpose of a graph data structure?",
+"o": [
+"To store data in a linear order.",
+"To represent relationships between entities.",
+"To implement a hash table.",
+"To manage network connections."
+],
+"a": 1,
+"w": "Vertices are the things and edges are the links, as in maps and social networks."
+},
+{
+"id": 417,
+"s": "Computer Organization",
+"q": "What is the purpose of Direct Memory Access (DMA)?",
+"o": [
+"To speed up CPU calculations.",
+"To allow peripherals to access memory directly without CPU intervention.",
+"To simplify memory management.",
+"To improve network communication."
+],
+"a": 1,
+"w": "The CPU only starts the transfer and is interrupted when it is finished."
+},
+{
+"id": 418,
+"s": "Computer Organization",
+"q": "What is the function of the address bus?",
+"o": [
+"To transfer data between CPU and memory.",
+"To carry the memory address to be accessed.",
+"To control the flow of data.",
+"To manage input/output devices."
+],
+"a": 1,
+"w": "It says where to read or write. The data bus carries the content."
+},
+{
+"id": 419,
+"s": "Operating Systems",
+"q": "What is the purpose of a virtual file system (VFS)?",
+"o": [
+"To manage processes.",
+"To provide a uniform interface for different file systems.",
+"To control memory access.",
+"To manage network connections."
+],
+"a": 1,
+"w": "Programs use the same calls whether a file is on ext4, FAT or a network drive."
+},
+{
+"id": 420,
+"s": "Operating Systems",
+"q": "What is the purpose of process synchronization?",
+"o": [
+"To manage system security.",
+"To coordinate the execution of multiple processes to prevent data inconsistencies.",
+"To control memory allocation.",
+"To manage network traffic."
+],
+"a": 1,
+"w": "Without it, two processes changing the same data can spoil the result (a race condition)."
+},
+{
+"id": 421,
+"s": "Automata Theory",
+"q": "Which of the following is NOT a property of regular languages?",
+"o": [
+"Closure under union",
+"Closure under infinite union",
+"Closure under complement",
+"Closure under concatenation"
+],
+"a": 1,
+"w": "Regular languages are closed under union of two languages, but an infinite union can give any language, such as a^n b^n."
+},
+{
+"id": 423,
+"s": "Database Systems",
+"q": "Which of the following is a benefit of database normalization?",
+"o": [
+"Increased data redundancy",
+"Reduced data integrity",
+"Minimized data anomalies",
+"Slower queries"
+],
+"a": 2,
+"w": "Each fact lives in one place, so updates cannot leave contradictions behind."
+},
+{
+"id": 426,
+"s": "Data Structures",
+"q": "Which of the following operations is performed in O(1) time complexity in a hash table?",
+"o": [
+"Search",
+"Insertion",
+"Deletion",
+"All of the above (on average)"
+],
+"a": 3,
+"w": "With a good hash function all three take constant time on average."
+},
+{
+"id": 430,
+"s": "Operating Systems",
+"q": "Which of the following is an example of a non-preemptive scheduling algorithm?",
+"o": [
+"Round Robin",
+"Shortest Remaining Time First",
+"First Come First Serve",
+"Multilevel Queue Scheduling"
+],
+"a": 2,
+"w": "Once a process starts, FCFS lets it run until it finishes or blocks."
+},
+{
+"id": 431,
+"s": "Automata Theory",
+"q": "Which of the following describes a linear bounded automaton (LBA)?",
+"o": [
+"It has an infinite tape.",
+"It has a tape whose length is a linear function of the input length.",
+"It has a stack.",
+"It has a queue."
+],
+"a": 1,
+"w": "It is a Turing machine kept to tape in proportion to its input."
+},
+{
+"id": 432,
+"s": "Automata Theory",
+"q": "What is the halting problem in Turing machines?",
+"o": [
+"The problem of determining if a Turing machine enters a final state.",
+"The problem of determining if a Turing machine halts for a given input.",
+"The problem of determining if a Turing machine can recognize a regular language.",
+"The problem of determining if a Turing machine can generate a context-free language."
+],
+"a": 1,
+"w": "Turing proved that no general algorithm can answer this for every machine and input."
+},
+{
+"id": 433,
+"s": "Database Systems",
+"q": "What is the purpose of a data dictionary?",
+"o": [
+"To store actual data.",
+"To store metadata about the database structure.",
+"To manage user access levels.",
+"To optimize network connections."
+],
+"a": 1,
+"w": "It describes tables, columns, types and rules, not the rows themselves."
+},
+{
+"id": 434,
+"s": "Database Systems",
+"q": "What is the purpose of OLAP (Online Analytical Processing)?",
+"o": [
+"To manage real-time transactions.",
+"To perform multi-dimensional data analysis for decision support.",
+"To implement network security protocols.",
+"To manage individual user accounts."
+],
+"a": 1,
+"w": "OLAP cuts data by time, place, product and so on. Day-to-day transactions are OLTP."
+},
+{
+"id": 435,
+"s": "Data Structures",
+"q": "What is the purpose of a trie data structure?",
+"o": [
+"To store data in a linear fashion.",
+"To efficiently store and retrieve strings.",
+"To implement a hash table.",
+"To manage network connections."
+],
+"a": 1,
+"w": "Words with the same beginning share a path, which suits autocomplete."
+},
+{
+"id": 436,
+"s": "Data Structures",
+"q": "What is the purpose of a disjoint-set data structure?",
+"o": [
+"To store data in a random order.",
+"To efficiently track partitions of a set and merge partitions.",
+"To implement a hash table.",
+"To manage network connections."
+],
+"a": 1,
+"w": "It supports find and union, for example in Kruskal's spanning tree algorithm."
+},
+{
+"id": 438,
+"s": "Computer Organization",
+"q": "What is the function of the data bus?",
+"o": [
+"To carry the memory address to be accessed.",
+"To transfer data between CPU and memory.",
+"To control the flow of data.",
+"To manage input/output devices."
+],
+"a": 1,
+"w": "It carries the content, in both directions. The address bus says where."
+},
+{
+"id": 439,
+"s": "Operating Systems",
+"q": "What is the purpose of a journaling file system?",
+"o": [
+"To manage processes.",
+"To improve file system reliability by logging changes before applying them.",
+"To control memory access.",
+"To manage network connections."
+],
+"a": 1,
+"w": "After a crash the log is replayed or undone, so the file system stays consistent."
+},
+{
+"id": 440,
+"s": "Operating Systems",
+"q": "What is the purpose of inter-process communication (IPC)?",
+"o": [
+"To manage system security.",
+"To enable processes to exchange data and synchronize their actions.",
+"To control memory allocation.",
+"To manage network traffic."
+],
+"a": 1,
+"w": "Examples are pipes, message queues, shared memory and sockets."
+},
+{
+"id": 442,
+"s": "Automata Theory",
+"q": "What is the time complexity of converting an NFA to a DFA in the worst case?",
+"o": [
+"O(n)",
+"O(2^n)",
+"O(n log n)",
+"O(n^2)"
+],
+"a": 1,
+"w": "A DFA state is a set of NFA states, and n states have 2^n subsets."
+},
+{
+"id": 443,
+"s": "Database Systems",
+"q": "Which SQL command quickly removes every row from a table but keeps the table itself?",
+"o": [
+"DROP",
+"ALTER",
+"TRUNCATE",
+"REMOVE"
+],
+"a": 2,
+"w": "TRUNCATE empties the table in one step. DROP would remove the table as well."
+},
+{
+"id": 447,
+"s": "Computer Organization",
+"q": "Which of the following represents the number of bits a processor can process at a time?",
+"o": [
+"Clock Speed",
+"Word Size",
+"Cache Size",
+"Bus Width"
+],
+"a": 1,
+"w": "A 64-bit processor works on 64-bit words."
+},
+{
+"id": 448,
+"s": "Computer Organization",
+"q": "Which of the following is used to convert assembly language to machine code?",
+"o": [
+"Assembler",
+"Compiler",
+"Interpreter",
+"Linker"
+],
+"a": 0,
+"w": "It translates mnemonics almost one to one into machine instructions."
+},
+{
+"id": 449,
+"s": "Operating Systems",
+"q": "Which of the following is a key component of the Linux operating system?",
+"o": [
+"Kernel",
+"BIOS",
+"Compiler",
+"Device Driver"
+],
+"a": 0,
+"w": "The kernel manages processes, memory and devices. BIOS and compilers are separate."
+},
+{
+"id": 450,
+"s": "Operating Systems",
+"q": "Which of the following is a technique to avoid deadlock?",
+"o": [
+"Wait and Hold",
+"Circular Wait",
+"Resource Allocation Graph",
+"Banker’s Algorithm"
+],
+"a": 3,
+"w": "It only grants requests that keep the system in a safe state."
+},
+{
+"id": 451,
+"s": "Automata Theory",
+"q": "Which of the following describes a two-way finite automaton (2DFA)?",
+"o": [
+"It can move its read head both left and right on the input tape.",
+"It has two stacks.",
+"It has two input tapes.",
+"It can recognize context-sensitive languages."
+],
+"a": 0,
+"w": "Even with two-way movement it still accepts only regular languages."
+},
+{
+"id": 452,
+"s": "Automata Theory",
+"q": "What does the Myhill-Nerode theorem establish?",
+"o": [
+"A condition for a language to be context-free.",
+"A condition for a language to be regular, based on equivalence classes.",
+"A condition for a language to be recursively enumerable.",
+"A condition for a language to be context-sensitive."
+],
+"a": 1,
+"w": "A language is regular exactly when it has finitely many equivalence classes."
+},
+{
+"id": 453,
+"s": "Database Systems",
+"q": "What is the purpose of a materialized view?",
+"o": [
+"To provide a dynamic, real-time view of data.",
+"To store a precomputed result set for improved query performance.",
+"To manage user access levels.",
+"To optimize network connections."
+],
+"a": 1,
+"w": "It saves the result of a query, so reading is fast, but it has to be refreshed."
+},
+{
+"id": 454,
+"s": "Database Systems",
+"q": "What is the purpose of a star schema in data warehousing?",
+"o": [
+"To manage real-time transactions.",
+"To simplify data analysis by organizing data into fact and dimension tables.",
+"To implement network security protocols.",
+"To manage individual user accounts."
+],
+"a": 1,
+"w": "A central fact table holds the measurements, with dimension tables around it."
+},
+{
+"id": 455,
+"s": "Data Structures",
+"q": "What is the purpose of a bloom filter?",
+"o": [
+"To sort elements in linear time.",
+"To efficiently test set membership with a small probability of false positives.",
+"To implement a hash table with perfect hashing.",
+"To manage network connections with minimal overhead."
+],
+"a": 1,
+"w": "It may wrongly say \"present\", but it never wrongly says \"absent\"."
+},
+{
+"id": 456,
+"s": "Data Structures",
+"q": "What is the purpose of a skip list?",
+"o": [
+"To store data in a circular manner.",
+"To provide probabilistic data structures with efficient search, insertion, and deletion.",
+"To implement a hash table with variable bucket sizes.",
+"To manage network connections with adaptive routing."
+],
+"a": 1,
+"w": "Extra random levels act as express lanes over a sorted list, giving about O(log n)."
+},
+{
+"id": 457,
+"s": "Computer Organization",
+"q": "What is the purpose of branch prediction in a CPU?",
+"o": [
+"To simplify memory management.",
+"To improve pipeline performance by guessing the outcome of conditional branches.",
+"To reduce the size of the instruction cache.",
+"To improve network communication by reducing latency."
+],
+"a": 1,
+"w": "Fetching goes on along the guessed path, and a wrong guess is thrown away."
+},
+{
+"id": 458,
+"s": "Computer Organization",
+"q": "What is the function of a Translation Lookaside Buffer (TLB)?",
+"o": [
+"To cache frequently used instructions.",
+"To cache recent translations of virtual to physical memory addresses.",
+"To control the flow of data between peripherals.",
+"To manage network traffic between CPU and network interface."
+],
+"a": 1,
+"w": "A hit avoids reading the page table in memory."
+},
+{
+"id": 459,
+"s": "Operating Systems",
+"q": "What is the purpose of a capability-based security system?",
+"o": [
+"To manage processes with strict priority levels.",
+"To grant access to resources based on possession of unforgeable tokens.",
+"To control memory access using fixed-size pages.",
+"To manage network connections using stateless protocols."
+],
+"a": 1,
+"w": "Whoever holds the token may use the resource, like holding a key."
+},
+{
+"id": 460,
+"s": "Operating Systems",
+"q": "What is the purpose of a microkernel architecture?",
+"o": [
+"To run all operating system services in a single address space.",
+"To minimize the kernel's functionality, placing most services in user space.",
+"To control memory allocation using variable-sized segments.",
+"To manage network traffic using a centralized routing table."
+],
+"a": 1,
+"w": "Drivers and file systems run as ordinary processes, so one crash need not stop the system."
+},
+{
+"id": 461,
+"s": "Automata Theory",
+"q": "Which of the following describes a multi-tape Turing machine?",
+"o": [
+"It has a single tape that can be read and written in both directions.",
+"It has multiple tapes, each with its own read/write head.",
+"It has a stack and a queue.",
+"It can recognize only regular languages."
+],
+"a": 1,
+"w": "Separate heads make programs simpler and faster, but not more powerful."
+},
+{
+"id": 462,
+"s": "Automata Theory",
+"q": "What is the relationship between deterministic context-free languages (DCFLs) and context-free languages (CFLs)?",
+"o": [
+"DCFLs are a superset of CFLs.",
+"CFLs are a superset of DCFLs.",
+"DCFLs and CFLs are the same.",
+"There is no relationship between them."
+],
+"a": 1,
+"w": "Every deterministic one is context-free, but some, such as palindromes, need nondeterminism."
+},
+{
+"id": 463,
+"s": "Database Systems",
+"q": "What is the purpose of data encryption in a database?",
+"o": [
+"To compress data.",
+"To protect sensitive data from unauthorized access.",
+"To improve query performance.",
+"To manage user access levels."
+],
+"a": 1,
+"w": "Without the key, stolen data is unreadable."
+},
+{
+"id": 464,
+"s": "Database Systems",
+"q": "What is the CAP theorem?",
+"o": [
+"A theorem about the speed of database transactions.",
+"A theorem stating that a distributed database system can satisfy only two of the following three guarantees: Consistency, Availability, and Partition tolerance.",
+"A theorem about the security of database systems.",
+"A theorem about the scalability of database systems."
+],
+"a": 1,
+"w": "When the network splits, a system must choose between consistency and availability."
+},
+{
+"id": 465,
+"s": "Data Structures",
+"q": "What is the purpose of a Fibonacci heap?",
+"o": [
+"To store data in a linear fashion.",
+"To provide efficient implementation of mergeable heaps, supporting operations like decrease-key efficiently.",
+"To implement a hash table with minimal collisions.",
+"To manage network connections with adaptive bandwidth allocation."
+],
+"a": 1,
+"w": "Decrease-key takes O(1) amortized time, which helps Dijkstra's algorithm in theory."
+},
+{
+"id": 466,
+"s": "Data Structures",
+"q": "What is the purpose of an adjacency list representation of a graph?",
+"o": [
+"To store graph data in a contiguous block of memory.",
+"To efficiently represent sparse graphs, where the number of edges is much smaller than the number of possible edges.",
+"To provide constant-time access to any edge in the graph.",
+"To manage network connections between nodes."
+],
+"a": 1,
+"w": "It takes O(V + E) space, while a matrix always takes V x V."
+},
+{
+"id": 467,
+"s": "Computer Organization",
+"q": "What is the purpose of speculative execution in a CPU?",
+"o": [
+"To reduce power consumption.",
+"To improve performance by executing instructions before their actual need is known.",
+"To simplify memory management.",
+"To improve network communication."
+],
+"a": 1,
+"w": "Work is done early on a guess, and the results are dropped if they are not needed."
+},
+{
+"id": 468,
+"s": "Computer Organization",
+"q": "What is the function of the control bus?",
+"o": [
+"To transfer data between CPU and memory.",
+"To carry the memory address to be accessed.",
+"To carry control signals between the CPU and other components.",
+"To manage input/output devices."
+],
+"a": 2,
+"w": "Read, write, clock and interrupt signals travel on it."
+},
+{
+"id": 469,
+"s": "Operating Systems",
+"q": "What is the purpose of a real-time operating system (RTOS)?",
+"o": [
+"To maximize throughput.",
+"To guarantee timely execution of tasks with strict timing constraints.",
+"To minimize memory usage.",
+"To maximize network bandwidth."
+],
+"a": 1,
+"w": "What matters is meeting the deadline every time, not average speed."
+},
+{
+"id": 470,
+"s": "Operating Systems",
+"q": "What is the purpose of a hypervisor?",
+"o": [
+"To manage user accounts.",
+"To create and manage virtual machines.",
+"To control memory allocation.",
+"To manage network traffic."
+],
+"a": 1,
+"w": "It shares one physical computer among several guest operating systems."
+},
+{
+"id": 471,
+"s": "Automata Theory",
+"q": "Which of the following languages is NOT context-free?",
+"o": [
+"{a^n b^n c^n | n ≥ 1}",
+"{a^n b^m | n, m ≥ 0}",
+"{ww^R | w ∈ {a, b}*}",
+"{a^n b^n | n ≥ 0}"
+],
+"a": 0,
+"w": "A single stack can match two counts but not three."
+},
+{
+"id": 472,
+"s": "Automata Theory",
+"q": "What is the Chomsky Normal Form (CNF) of a context-free grammar?",
+"o": [
+"A grammar where all productions have exactly two non-terminals or a single terminal",
+"A grammar where all productions have at most one terminal symbol",
+"A grammar where each rule has an equal number of terminals and non-terminals",
+"A grammar where non-terminals only produce epsilon transitions"
+],
+"a": 0,
+"w": "Rules look like A -> BC or A -> a, which the CYK parsing algorithm requires."
+},
+{
+"id": 474,
+"s": "Database Systems",
+"q": "What is a foreign key in a relational database?",
+"o": [
+"A key that uniquely identifies each record in a table",
+"A key that enforces referential integrity between tables",
+"A key used for indexing data",
+"A key that is automatically generated by the database"
+],
+"a": 1,
+"w": "Its value must exist in the referenced table, so there are no orphan rows."
+},
+{
+"id": 476,
+"s": "Data Structures",
+"q": "Which of the following is the best data structure for implementing an LRU cache?",
+"o": [
+"Array",
+"Hash Table",
+"Doubly Linked List",
+"Combination of Hash Table and Doubly Linked List"
+],
+"a": 3,
+"w": "The hash table finds an item in O(1), and the list moves it to the front in O(1)."
+},
+{
+"id": 477,
+"s": "Computer Organization",
+"q": "Which addressing mode is used when the operand is stored in a register?",
+"o": [
+"Immediate Addressing",
+"Register Addressing",
+"Direct Addressing",
+"Indirect Addressing"
+],
+"a": 1,
+"w": "The operand is already inside the CPU, so no memory access is needed."
+},
+{
+"id": 479,
+"s": "Operating Systems",
+"q": "Which page replacement algorithm replaces the page that has not been used for the longest period of time?",
+"o": [
+"First-In-First-Out (FIFO)",
+"Least Recently Used (LRU)",
+"Optimal Page Replacement",
+"Clock Algorithm"
+],
+"a": 1,
+"w": "It assumes that a page unused for a long time will not be needed soon."
+},
+{
+"id": 480,
+"s": "Operating Systems",
+"q": "What is the primary function of the inode in a UNIX-based file system?",
+"o": [
+"To store file data",
+"To store metadata about a file",
+"To store the file name",
+"To manage system permissions"
+],
+"a": 1,
+"w": "It holds the size, owner, permissions and block locations. The name is kept in the directory."
+},
+{
+"id": 481,
+"s": "Automata Theory",
+"q": "Which of the following describes a probabilistic Turing machine?",
+"o": [
+"It always halts.",
+"It can make transitions based on random choices.",
+"It can recognize only regular languages.",
+"It has an infinite stack."
+],
+"a": 1,
+"w": "It can toss coins as it runs, which leads to classes such as BPP."
+},
+{
+"id": 482,
+"s": "Automata Theory",
+"q": "What is the Cook-Levin theorem?",
+"o": [
+"It establishes the relationship between regular and context-free languages.",
+"It proves that the Boolean satisfiability problem (SAT) is NP-complete.",
+"It defines the limits of Turing machines.",
+"It classifies all formal grammars."
+],
+"a": 1,
+"w": "It was the first problem proved NP-complete, and many others are proved by reducing from it."
+},
+{
+"id": 483,
+"s": "Database Systems",
+"q": "What is the purpose of a distributed database?",
+"o": [
+"To store all data in a single location.",
+"To store data across multiple physical locations.",
+"To encrypt all data before storage.",
+"To manage user access levels for a single application."
+],
+"a": 1,
+"w": "Data can be near its users, and one failed site does not stop the rest."
+},
+{
+"id": 484,
+"s": "Database Systems",
+"q": "What is eventual consistency in distributed databases?",
+"o": [
+"A guarantee that all replicas will always have the same data.",
+"A guarantee that all replicas will eventually have the same data.",
+"A guarantee that data will be encrypted at all times.",
+"A guarantee that data will be stored in a single location."
+],
+"a": 1,
+"w": "If updates stop, the copies come to agree, but a read in between may be out of date."
+},
+{
+"id": 485,
+"s": "Data Structures",
+"q": "What is the purpose of a suffix tree?",
+"o": [
+"To store data in a linear fashion.",
+"To efficiently store and retrieve all suffixes of a string.",
+"To implement a hash table with perfect hashing.",
+"To manage network connections with minimal overhead."
+],
+"a": 1,
+"w": "It finds a pattern of length m in O(m) time."
+},
+{
+"id": 486,
+"s": "Data Structures",
+"q": "What is the purpose of a red-black tree?",
+"o": [
+"To store data in a random order.",
+"To maintain a balanced binary search tree with efficient insert and delete operations.",
+"To implement a hash table with variable bucket sizes.",
+"To manage network connections with adaptive routing."
+],
+"a": 1,
+"w": "Colouring rules keep the longest path at most twice the shortest."
+},
+{
+"id": 487,
+"s": "Computer Organization",
+"q": "What is the purpose of a vector processor?",
+"o": [
+"To execute single instructions on multiple data elements simultaneously.",
+"To execute multiple instructions on a single data element.",
+"To simplify memory management.",
+"To improve network communication by reducing latency."
+],
+"a": 0,
+"w": "One instruction works on many values at once (SIMD)."
+},
+{
+"id": 488,
+"s": "Computer Organization",
+"q": "What is the function of a memory controller?",
+"o": [
+"To cache frequently used instructions.",
+"To manage the flow of data between the CPU and main memory.",
+"To control the flow of data between peripherals.",
+"To manage network traffic between CPU and network interface."
+],
+"a": 1,
+"w": "It schedules reads, writes and refreshes for the RAM."
+},
+{
+"id": 489,
+"s": "Operating Systems",
+"q": "What is the purpose of a containerization technology (e.g., Docker)?",
+"o": [
+"To manage user accounts with strict access controls.",
+"To package and run applications in isolated environments.",
+"To control memory allocation using fixed-size pages.",
+"To manage network connections using stateless protocols."
+],
+"a": 1,
+"w": "Containers share the host kernel, so they are lighter than virtual machines."
+},
+{
+"id": 490,
+"s": "Operating Systems",
+"q": "What is the purpose of a security information and event management (SIEM) system?",
+"o": [
+"To manage user accounts.",
+"To collect and analyze security logs from various sources to detect threats.",
+"To control memory allocation.",
+"To manage network traffic."
+],
+"a": 1,
+"w": "It connects events from many systems to spot an attack."
+},
+{
+"id": 491,
+"s": "Automata Theory",
+"q": "Which of the following is NOT true of every regular language?",
+"o": [
+"It can be recognized by a finite automaton",
+"It can be expressed using a regular expression",
+"It can be recognized by a pushdown automaton",
+"Recognizing it needs unlimited memory"
+],
+"a": 3,
+"w": "A finite automaton is enough, so the memory needed is fixed. Any PDA can do the job too."
+},
+{
+"id": 492,
+"s": "Automata Theory",
+"q": "What does the pumping lemma for regular languages prove?",
+"o": [
+"All context-free languages are regular",
+"If a language is regular, then sufficiently long words in it can be pumped",
+"All recursively enumerable languages are context-free",
+"A language is regular if and only if it can be represented by a deterministic finite automaton"
+],
+"a": 1,
+"w": "A long word must repeat a state, and the loop between can be repeated any number of times."
+},
+{
+"id": 494,
+"s": "Database Systems",
+"q": "Which of the following is true about a deadlock in databases?",
+"o": [
+"It occurs when multiple transactions hold locks that prevent progress",
+"It can always be resolved by rolling back one transaction",
+"It happens only in distributed databases",
+"It cannot be prevented"
+],
+"a": 0,
+"w": "Each holds a lock that another needs. The database usually aborts one of them."
+},
+{
+"id": 496,
+"s": "Data Structures",
+"q": "Which of the following is true about a circular linked list?",
+"o": [
+"It has no NULL pointers",
+"It cannot be traversed",
+"It does not support insertion",
+"It can only store integers"
+],
+"a": 0,
+"w": "The last node points to the first, so no link is NULL."
+},
+{
+"id": 497,
+"s": "Computer Organization",
+"q": "What is the primary function of cache memory in a computer system?",
+"o": [
+"To permanently store data",
+"To provide temporary storage for input/output operations",
+"To act as a buffer between the CPU and main memory",
+"To replace the need for RAM"
+],
+"a": 2,
+"w": "It holds recently used data because RAM is much slower than the CPU."
+},
+{
+"id": 498,
+"s": "Computer Organization",
+"q": "Which of the following represents the fastest memory in the memory hierarchy?",
+"o": [
+"Cache",
+"RAM",
+"Hard Disk",
+"Solid-State Drive (SSD)"
+],
+"a": 0,
+"w": "Cache is built from fast SRAM close to the CPU. Of these options, nothing is faster."
+},
+{
+"id": 499,
+"s": "Operating Systems",
+"q": "Which of the following is a characteristic of a microkernel?",
+"o": [
+"It runs most system services in kernel mode",
+"It has a large, monolithic design",
+"It provides only essential functionalities in kernel mode",
+"It does not support inter-process communication"
+],
+"a": 2,
+"w": "Usually scheduling, basic memory handling and message passing stay in the kernel."
+},
+{
+"id": 500,
+"s": "Operating Systems",
+"q": "What is the purpose of demand paging in virtual memory?",
+"o": [
+"To load the entire process into memory before execution",
+"To load only the required pages of a process into memory when needed",
+"To prevent page faults",
+"To avoid the use of swap space"
+],
+"a": 1,
+"w": "A page is loaded at its first use, through a page fault."
+},
+{
+"id": 501,
+"s": "Automata Theory",
+"q": "Which of the following describes a quantum finite automaton (QFA)?",
+"o": [
+"It operates on classical bits.",
+"It operates on qubits and uses quantum superposition and entanglement.",
+"It has an infinite stack.",
+"It can recognize only regular languages with certainty."
+],
+"a": 1,
+"w": "Its state can be a superposition, and measuring it gives an accept or reject probability."
+},
+{
+"id": 502,
+"s": "Automata Theory",
+"q": "What is the PCP (Post Correspondence Problem)?",
+"o": [
+"A problem about the decidability of regular languages.",
+"An undecidable decision problem over strings.",
+"A problem about the complexity of context-free language parsing.",
+"A problem about the efficiency of Turing machine simulations."
+],
+"a": 1,
+"w": "You must arrange pairs of strings so that the top and bottom read the same. No algorithm always decides this."
+},
+{
+"id": 503,
+"s": "Database Systems",
+"q": "What is the purpose of a graph database?",
+"o": [
+"To store only numerical data.",
+"To store data as nodes and edges, emphasizing relationships between data points.",
+"To encrypt all data using a single key.",
+"To manage user access levels for a single table."
+],
+"a": 1,
+"w": "Following links is quick, which suits social networks and recommendations."
+},
+{
+"id": 504,
+"s": "Database Systems",
+"q": "What is the purpose of a NoSQL database?",
+"o": [
+"To enforce strict relational schemas.",
+"To provide flexible data models for high scalability and availability.",
+"To store data only in a single location.",
+"To manage user access levels for a single application."
+],
+"a": 1,
+"w": "Documents, key-value pairs, columns or graphs can be stored without a strict table design."
+},
+{
+"id": 505,
+"s": "Data Structures",
+"q": "What is the purpose of a persistent data structure?",
+"o": [
+"To store data only in volatile memory.",
+"To allow access to all versions of the data structure after modifications.",
+"To implement a hash table with perfect hashing and constant-time lookups.",
+"To manage network connections using a fixed routing table."
+],
+"a": 1,
+"w": "An update makes a new version and shares the unchanged parts with the old one."
+},
+{
+"id": 506,
+"s": "Data Structures",
+"q": "What is the purpose of a sparse matrix representation?",
+"o": [
+"To store all matrix elements, regardless of their value.",
+"To efficiently store matrices with a large number of zero elements.",
+"To implement a hash table with minimal collisions and constant-time access.",
+"To manage network connections using adaptive bandwidth allocation and routing."
+],
+"a": 1,
+"w": "Only the non-zero values and their positions are stored."
+},
+{
+"id": 507,
+"s": "Computer Organization",
+"q": "What is the purpose of a systolic array?",
+"o": [
+"To execute general-purpose instructions.",
+"To perform specialized computations with regular data flow, often used in signal and image processing.",
+"To simplify memory management in complex systems.",
+"To improve network communication by reducing latency in wide-area networks."
+],
+"a": 1,
+"w": "Data flows step by step through a grid of simple units, as in many AI chips."
+},
+{
+"id": 508,
+"s": "Computer Organization",
+"q": "What is the function of a System on a Chip (SoC)?",
+"o": [
+"To cache frequently used instructions from multiple CPUs.",
+"To integrate all or most components of a computer or other electronic system onto a single integrated circuit.",
+"To control the flow of data between multiple peripherals in a distributed system.",
+"To manage network traffic between multiple CPUs and network interfaces."
+],
+"a": 1,
+"w": "CPU, graphics, memory control and radios share one chip, as in phones."
+},
+{
+"id": 509,
+"s": "Operating Systems",
+"q": "What is the purpose of a unikernel?",
+"o": [
+"To manage user accounts with granular access controls in a large system.",
+"To create a specialized operating system image that includes only the necessary libraries and kernel components for a specific application.",
+"To control memory allocation using a dynamically sized paging system.",
+"To manage network connections using a dynamic routing table and adaptive protocols."
+],
+"a": 1,
+"w": "It has one address space and one purpose, so it is small and starts quickly."
+},
+{
+"id": 510,
+"s": "Operating Systems",
+"q": "What is the purpose of a Trusted Platform Module (TPM)?",
+"o": [
+"To manage user accounts in a distributed system.",
+"To provide hardware-based security functions, such as secure key storage and cryptographic operations.",
+"To control memory allocation using a secure paging system.",
+"To manage network traffic using a secure routing protocol."
+],
+"a": 1,
+"w": "Keys stay inside a separate chip, so software cannot simply copy them."
+}
+]
+}

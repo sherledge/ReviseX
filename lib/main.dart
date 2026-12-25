@@ -1,88 +1,38 @@
-import 'package:ReviseX/custom_quiz_setup.dart';
-import 'package:ReviseX/home_page.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:go_router/go_router.dart';
-import 'package:ReviseX/intro_page.dart';
-import 'package:ReviseX/loading_page.dart'; // ✅ New loading page
-import 'package:ReviseX/quiz_page.dart';
-import 'package:ReviseX/score_page.dart';
-import 'package:ReviseX/review_questions_page.dart'; // ✅ New Review Questions Page
-import 'package:ReviseX/detailed_score_page.dart'; // ✅ New Detailed Score Page
+
+import 'data/database.dart';
+import 'screens/onboarding.dart';
+import 'screens/shell.dart';
+import 'store.dart';
 import 'theme.dart';
 
-void main() {
-  runApp(const ProviderScope(child: MyApp()));
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  LicenseRegistry.addLicense(() async* {
+    yield LicenseEntryWithLineBreaks(['DM Sans', 'Anonymous Pro'], await rootBundle.loadString('assets/fonts/OFL.txt'));
+  });
+  final store = Store(AppDatabase());
+  await store.load();
+  runApp(ProviderScope(overrides: [storeProvider.overrideWith((_) => store)], child: const ReviseXApp()));
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class ReviseXApp extends ConsumerWidget {
+  const ReviseXApp({super.key});
 
   @override
-  Widget build(BuildContext context) {
-    return MaterialApp.router(
-      debugShowCheckedModeBanner: false, // ✅ Hides the debug banner
-      title: 'Quiz App',
-      theme: AppTheme.themeData,
-      routerConfig: _router,
+  Widget build(BuildContext context, WidgetRef ref) {
+    final theme = ref.watch(storeProvider.select((s) => s.theme));
+    final onboarded = ref.watch(storeProvider.select((s) => s.onboarded));
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: 'ReviseX',
+      theme: buildTheme(Brightness.light),
+      darkTheme: buildTheme(Brightness.dark),
+      themeMode: ThemeMode.values.asNameMap()[theme] ?? ThemeMode.system,
+      home: onboarded ? const Shell() : const Onboarding(),
     );
   }
 }
-
-// ✅ Custom Fade Transition for smooth navigation
-CustomTransitionPage _fadeTransition(Widget page) {
-  return CustomTransitionPage(
-    child: page,
-    transitionsBuilder: (context, animation, secondaryAnimation, child) {
-      return FadeTransition(
-        opacity: animation,
-        child: child,
-      );
-    },
-  );
-}
-
-// ✅ Updated GoRouter with all screens
-final GoRouter _router = GoRouter(
-  initialLocation: '/',
-  routes: [
-    GoRoute(
-      path: '/',
-      pageBuilder: (context, state) => _fadeTransition(const IntroPage()),
-    ),
-    GoRoute(
-      path: '/loading',
-      builder: (context, state) {
-        final quizType = state.extra as QuizType;
-        return LoadingPage(quizType: quizType);
-      },
-    ),
-    GoRoute(
-      path: '/quiz',
-      pageBuilder: (context, state) => _fadeTransition(const QuizPage()),
-    ),
-    GoRoute(
-      path: '/home',
-      pageBuilder: (context, state) => _fadeTransition(const HomePage()),
-    ),
-    GoRoute(
-      path: '/score',
-      pageBuilder: (context, state) => _fadeTransition(const ScorePage()),
-    ),
-    GoRoute(
-      path: '/review-questions',
-      pageBuilder: (context, state) =>
-          _fadeTransition(const ReviewQuestionsPage()),
-    ),
-    GoRoute(
-      path: '/detailed-score',
-      pageBuilder: (context, state) =>
-          _fadeTransition(const DetailedScorePage()),
-    ),
-        GoRoute(
-      path: '/custom_quiz_setup',
-      pageBuilder: (context, state) =>
-          _fadeTransition(const CustomQuizSetupPage()),
-    ),
-  ],
-);
